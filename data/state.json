@@ -1,8 +1,8 @@
 {
   "version": 1,
   "last_run": "2026-12-08",
-  "updated_at": "2026-12-08T02:47:28",
-  "count": 2281,
+  "updated_at": "2026-12-08T23:55:02",
+  "count": 2286,
   "seen": {
     "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Intern---Returnship---RMO_R171621": {
       "source": "Adobe (workday)",
@@ -6261,6 +6261,26 @@
       "url": "https://go.vansh.nyc/1U7?s=y",
       "location": "San Francisco, CA Seattle, WA",
       "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://go.vansh.nyc/1Vf?s=y": {
+      "source": "vanshb03",
+      "company": "LinkedIn",
+      "role": "Information Security Engineering Intern, Detection and Response",
+      "url": "https://go.vansh.nyc/1Vf?s=y",
+      "location": "Sunnyvale, CA",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://go.vansh.nyc/1Vm?s=y": {
+      "source": "vanshb03",
+      "company": "Amazon",
+      "role": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vm?s=y",
+      "location": "San Francisco, CA",
+      "posted": "2026-12-08",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
     },
@@ -20765,11 +20785,11 @@
       "last_seen": "2026-12-08"
     },
     "https://www.pinterestcareers.com/jobs": {
-      "source": "SimplifyJobs",
+      "source": "speedyapply",
       "company": "Pinterest",
-      "role": "Software Engineer Intern",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify",
-      "location": "Remote in USA",
+      "role": "Software Engineer Intern - AI Enablement - USA",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "location": "San Francisco, CA +1",
       "posted": null,
       "first_seen": "2026-10-01",
       "last_seen": "2026-12-08"
@@ -22084,6 +22104,16 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-08"
     },
+    "https://zapply.jobs/l/d/sr-LinkedIn3-744000166069249?s=gh-internships-2027": {
+      "source": "zapplyjobs",
+      "company": "LinkedIn",
+      "role": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+      "url": "https://zapply.jobs/l/d/sr-LinkedIn3-744000166069249?s=gh-internships-2027",
+      "location": "Sunnyvale, CA",
+      "posted": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
     "https://zapply.jobs/l/d/workday-adobe-external-experienced-R171519?s=gh-internships-2027": {
       "source": "zapplyjobs",
       "company": "Adobe",
@@ -22484,6 +22514,16 @@
       "first_seen": "2026-10-22",
       "last_seen": "2026-10-25"
     },
+    "https://zapply.jobs/l/d/workday-intel-external-JR0287857?s=gh-internships-2027": {
+      "source": "zapplyjobs",
+      "company": "Intel",
+      "role": "Data Science and Analytics Graduate Intern New 2027",
+      "url": "https://zapply.jobs/l/d/workday-intel-external-JR0287857?s=gh-internships-2027",
+      "location": "US, Oregon, Hillsboro",
+      "posted": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
     "https://zapply.jobs/l/d/workday-intel-external-JR0287859?s=gh-internships-2027": {
       "source": "zapplyjobs",
       "company": "Intel",
@@ -22534,6 +22574,16 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-24"
     },
+    "https://zapply.jobs/l/d/workday-intel-external-JR0288879?s=gh-internships-2027": {
+      "source": "zapplyjobs",
+      "company": "Intel",
+      "role": "SCPO Supply Chain Planning and AI Intern",
+      "url": "https://zapply.jobs/l/d/workday-intel-external-JR0288879?s=gh-internships-2027",
+      "location": "California Folsom",
+      "posted": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
     "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2016035?s=gh-internships-2027": {
       "source": "zapplyjobs",
       "company": "NVIDIA",
@@ -22542,7 +22592,7 @@
       "location": "US, CA, Santa Clara",
       "posted": null,
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2023492?s=gh-internships-2027": {
       "source": "zapplyjobs",
