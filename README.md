@@ -15,12 +15,51 @@ and is remembered from then on.
 
 <!-- RADAR:START -->
 
-### Tracking 595 open internship posting(s)
+### Tracking 619 open internship posting(s)
 
-_Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered by season or role — you see everything at the companies you follow._
+_Target season: Summer 2027. Last checked 2026-12-15. Postings are not filtered by season or role — you see everything at the companies you follow._
+
+**34 new since the last check:**
+
+| Company | Role | Location | Posted | |
+| --- | --- | --- | --- | --- |
+| Amazon | Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027 | Austin, TX | - | [Apply](https://www.amazon.jobs/jobs/10628679/apply) |
+| Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201?utm_source=Simplify&ref=Simplify) |
+| Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271?utm_source=Simplify&ref=Simplify) |
+| Capital One | Backend Software Engineer Intern, BackToTheCRedit | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/204?s=y) |
+| Capital One | Backend Software Engineer Intern, Customer Acquisitions App Experience | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/201?s=y) |
+| Capital One | Full Stack Software Engineer Intern | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern - Team Integrated Storefront | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern - Team Pickle | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern - Team Sprout | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern, Integrated Storefront | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/202?s=y) |
+| Capital One | Full Stack Software Engineer Intern, Pickle | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/203?s=y) |
+| Capital One | Full Stack Software Engineer Intern, Tachyon One | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/205?s=y) |
+| Capital One | Full Stack Software Engineer Intern, Team Sprout | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/1ZY?s=y) |
+| Capital One | Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) |
+| Capital One | Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) |
+| Capital One | Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) |
+| Capital One | Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) |
+| Capital One | Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) |
+| Capital One | Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) |
+| Intel | Firmware Development Undergraduate Engineer Intern | Santa Clara, CA Hillsboro, OR Folsom, CA | Dec 13 | [Apply](https://go.vansh.nyc/20J?s=y) |
+| Intel | Software Engineer Intern | Hillsboro, OR | Dec 13 | [Apply](https://go.vansh.nyc/211?s=y) |
+| Intel | Software Engineer Undergraduate Intern | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) |
+| Intel | Software Engineer Undergraduate Intern | US, Oregon, Hillsboro | - | [Apply](https://zapply.jobs/l/d/workday-intel-external-JR0290009?s=gh-internships-2027) |
+| Mastercard | Software Engineer Intern | Vancouver, Canada | Dec 13 | [Apply](https://go.vansh.nyc/20d?s=y) |
+| Mastercard | Software Engineer Intern | Vancouver, BC, Canada | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620?utm_source=Simplify&ref=Simplify) |
+| Microsoft | Research Intern - Data Accelerator Pathfinding | Hillsboro, OR Mountain View, CA United States | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138196?utm_source=Simplify&ref=Simplify) |
+| Salesforce | AI Builder Intern | New York, NY | Dec 14 | [Apply](https://go.vansh.nyc/209?s=y) |
+| Salesforce | AI Builder Intern | NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300?utm_source=Simplify&ref=Simplify) |
+| Salesforce | AI Builder Intern | NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1?utm_source=Simplify&ref=Simplify) |
+| Salesforce | Summer 2027 Intern - AI Builder | New York - New York | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) |
+| Snap | Machine Learning Engineer Intern | LA Bellevue, WA Sunnyvale, CA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI?utm_source=Simplify&ref=Simplify) |
+| Snap | Research Intern | Bellevue, WA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI?utm_source=Simplify&ref=Simplify) |
+| Snap | Software Engineer Intern - Summer 2027 | Los Angeles, CA +3 | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
+| Snap | Software Engineer Intern - Summer 2027 | 4 locations LA NYC Bellevue, WA Sunnyvale, CA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify) |
 
 <details>
-<summary>All 595 tracked postings</summary>
+<summary>All 619 tracked postings</summary>
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
@@ -59,6 +98,7 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Amazon | Cloud Hardware Development Engineer Intern | Austin, TX Cupertino, CA | Oct 22 | [Apply](https://go.vansh.nyc/gL?s=y) |
 | Amazon | Cloud Hardware Development Engineer Intern | Austin, TX Cupertino, CA | - | [Apply](https://amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027?utm_source=Simplify&ref=Simplify) |
 | Amazon | Cloud Hardware Development Engineer Intern - Annapurna Labs - 2027 | Austin, TX | - | [Apply](https://www.amazon.jobs/jobs/10517649/apply) |
+| Amazon | Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027 | Austin, TX | - | [Apply](https://www.amazon.jobs/jobs/10628679/apply) |
 | Amazon | Economics Intern - Structural IO | 4 locations Seattle, WA Arlington County, Arlington, VA NYC Bellevue, WA | - | [Apply](https://amazon.jobs/en/jobs/10564110/phd-economics-intern-structural-io-summer-2027?utm_source=Simplify&ref=Simplify) |
 | Amazon | Front-End Engineer Intern | Seattle, WA Chicago, IL Bellevue, WA | - | [Apply](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us?utm_source=Simplify&ref=Simplify) |
 | Amazon | Front-End Engineer Internship - 2027 - US | Seattle, WA | - | [Apply](https://www.amazon.jobs/jobs/10609992/apply) |
@@ -103,19 +143,19 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Amazon | Software Engineer Intern - Machine Learning/Automated Reasoning | 9 locations Boston, MA Seattle, WA Austin, TX Irvine, CA Arlington County, Arlington, VA NYC Bellevue, WA Sunnyvale, CA San Diego, CA | - | [Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027?utm_source=Simplify&ref=Simplify) |
 | Amazon | Software Engineer Intern, AWS Database | United States | Oct 22 | [Apply](https://go.vansh.nyc/gJ?s=y) |
 | Amazon | Software Engineering Intern | San Francisco, CA | Dec 03 | [Apply](https://go.vansh.nyc/1Sa?s=y) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622150/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622149/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622148/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622152/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622151/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622153/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622155/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621265/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621264/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621263/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622153/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622149/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622150/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622152/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621262/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621267/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621266/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621265/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621264/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621263/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10619681/apply) |
 | Amazon | Technical Product Manager Intern | Seattle, WA Arlington County, Arlington, VA | - | [Apply](https://amazon.jobs/en/jobs/10509639/product-manager-technical-pmt-intern-summer-2027?utm_source=Simplify&ref=Simplify) |
 | Apple | Applied Data Solutions Program Intern | Austin, TX Cupertino, CA | Aug 27 | [Apply](https://go.vansh.nyc/17v?s=y) |
@@ -129,15 +169,30 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Atlassian | Financial Data Analyst Intern | San Francisco, CA | Dec 01 | [Apply](https://go.vansh.nyc/1Py?s=y) |
 | Atlassian | Financial Data Analyst Intern | SF | - | [Apply](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?utm_source=Simplify&ref=Simplify) |
 | Atlassian | Security Engineer Intern | Seattle, WA | Oct 18 | [Apply](https://go.vansh.nyc/QW?s=y) |
+| Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201?utm_source=Simplify&ref=Simplify) |
+| Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271?utm_source=Simplify&ref=Simplify) |
+| Capital One | Backend Software Engineer Intern, BackToTheCRedit | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/204?s=y) |
+| Capital One | Backend Software Engineer Intern, Customer Acquisitions App Experience | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/201?s=y) |
 | Capital One | Data Analytics Engineering Intern | Toronto, Canada | Dec 10 | [Apply](https://go.vansh.nyc/1WS?s=y) |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1?utm_source=Simplify&ref=Simplify) |
 | Capital One | Data Scientist Intern | Toronto, Canada | Dec 10 | [Apply](https://go.vansh.nyc/1WR?s=y) |
-| Capital One | Intern, Data Analytics Engineering - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
-| Capital One | Intern, Data Scientist - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) |
-| Cisco | Business Analyst I (Intern) United States | San Jose California US | - | [Apply](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024552?s=gh-internships-2027) |
+| Capital One | Full Stack Software Engineer Intern | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern - Team Integrated Storefront | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern - Team Pickle | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern - Team Sprout | Toronto, ON, Canada | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268?utm_source=Simplify&ref=Simplify) |
+| Capital One | Full Stack Software Engineer Intern, Integrated Storefront | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/202?s=y) |
+| Capital One | Full Stack Software Engineer Intern, Pickle | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/203?s=y) |
+| Capital One | Full Stack Software Engineer Intern, Tachyon One | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/205?s=y) |
+| Capital One | Full Stack Software Engineer Intern, Team Sprout | Toronto, Canada | Dec 14 | [Apply](https://go.vansh.nyc/1ZY?s=y) |
+| Capital One | Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) |
+| Capital One | Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) |
+| Capital One | Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) |
+| Capital One | Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) |
+| Capital One | Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) |
+| Capital One | Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) |
 | Cisco | Business Analyst I (Intern) United States | San Jose, California | - | [Apply](https://zapply.jobs/l/d/phenom-cisco-2024552?s=gh-internships-2027) |
+| Cisco | Business Analyst I (Intern) United States | San Jose California US | - | [Apply](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024552?s=gh-internships-2027) |
 | Cisco | Data Engineer I Intern | Research Triangle Park, NC | Nov 30 | [Apply](https://go.vansh.nyc/1Mm?s=y) |
-| Cisco | Firmware Engineer II - Co-op - United States | Maynard, MA | - | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Maynard-Massachusetts-US/Firmware-Engineer-II--Co-op----United-States_2026913) |
 | Cisco | Software Consulting Engineer I Intern | Research Triangle Park, NC | Sep 30 | [Apply](https://go.vansh.nyc/fX?s=y) |
 | Cisco | Software Engineer Data & AI I (Intern) – United States | Fulton, Maryland, US | - | [Apply](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033704?s=gh-internships-2027) |
 | Cisco | Software Engineer Data & AI I - Intern - United States | Fulton, MD | - | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704) |
@@ -154,13 +209,11 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Cloudflare | Software Engineer Intern (2027) | In-Office | Oct 05 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
 | Cloudflare | Software Engineer Intern (2027) - London, UK | In-Office | Oct 05 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
 | Cloudflare | Software Engineer Intern - 2027 - Austin - TX | Austin, TX | - | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
-| Coinbase | Acceleration Programs Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | Coinbase | Analytics Engineer Intern | San Francisco, CA | Sep 08 | [Apply](https://go.vansh.nyc/Mt?s=y) |
 | Coinbase | Analytics Engineer Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) |
 | Coinbase | Associate Product Manager Intern | Hybrid - San Francisco, CA | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) |
 | Coinbase | Business Controller Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366) |
-| Coinbase | Employee and Workplace Experience Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429) |
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Oct 09 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Coinbase | Forward Deployed Engineer Intern, HR Technology | New York, NY | Oct 09 | [Apply](https://go.vansh.nyc/Gv?s=y) |
 | Coinbase | Institutional Operations Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) |
@@ -183,8 +236,8 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Datadog | Applied Science Intern | Paris, France | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) |
 | Datadog | Research Science Intern (PhD) | New York, New York, USA; Pittsburgh, Pennsylvania, USA | Sep 15 | [Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) |
 | Datadog | Research Science Intern (PhD) | New York, New York, USA | Nov 30 | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
-| Datadog | Software Engineering Intern | Madrid, Spain | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | Datadog | Software Engineering Intern | Paris, France | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
+| Datadog | Software Engineering Intern | Madrid, Spain | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | Dropbox | Global Collections Analyst Intern | Remote - Ireland | Dec 10 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) |
 | Figma | PhD Intern - Software Engineer - Interaction Design - 2027 | San Francisco, CA +1 | - | [Apply](https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004) |
 | Figma | PhD Intern, AI Applied Scientist (2027) | San Francisco, CA • New York, NY | Oct 05 | [Apply](https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004) |
@@ -195,12 +248,16 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Figma | Software Engineer Intern - Summer 2027 | San Francisco, CA +1 | - | [Apply](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) |
 | Google | Software Engineering Intern - PhD - Summer 2027 | Mountain View, CA +29 | - | [Apply](https://www.google.com/about/careers/applications/jobs/results/91436104816698054) |
 | Intel | AI Data Science / Software Engineering PhD Intern | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139?utm_source=Simplify&ref=Simplify) |
-| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
-| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) |
 | Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139) |
+| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) |
+| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
 | Intel | Data Science and Analytics Graduate Intern New 2027 | US, Oregon, Hillsboro | - | [Apply](https://zapply.jobs/l/d/workday-intel-external-JR0287857?s=gh-internships-2027) |
 | Intel | Design Verification Engineer Intern | 4 locations Austin, TX Santa Clara, CA Hillsboro, OR Fort Collins, CO | Nov 23 | [Apply](https://go.vansh.nyc/1M3?s=y) |
+| Intel | Firmware Development Undergraduate Engineer Intern | Santa Clara, CA Hillsboro, OR Folsom, CA | Dec 13 | [Apply](https://go.vansh.nyc/20J?s=y) |
 | Intel | SCPO Supply Chain Planning and AI Intern | California Folsom | - | [Apply](https://zapply.jobs/l/d/workday-intel-external-JR0288879?s=gh-internships-2027) |
+| Intel | Software Engineer Intern | Hillsboro, OR | Dec 13 | [Apply](https://go.vansh.nyc/211?s=y) |
+| Intel | Software Engineer Undergraduate Intern | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) |
+| Intel | Software Engineer Undergraduate Intern | US, Oregon, Hillsboro | - | [Apply](https://zapply.jobs/l/d/workday-intel-external-JR0290009?s=gh-internships-2027) |
 | Intel | Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1) |
 | JP Morgan Chase | Applied AI Intern - HR CDAO | NYC | - | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549?utm_source=Simplify&ref=Simplify) |
 | JP Morgan Chase | Consumer & Community Banking Intern | Palo Alto, CA Columbus, OH NYC | - | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807923?utm_source=Simplify&ref=Simplify) |
@@ -214,13 +271,11 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | LinkedIn | AI/ML Engineer Intern | Mountain View, CA | - | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=Simplify&ref=Simplify) |
 | LinkedIn | AI/ML Engineer Intern - Generative AI | Mountain View, CA | - | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162623639?utm_source=Simplify&ref=Simplify) |
 | LinkedIn | Artificial Intelligence/Machine Learning Engineer Intern - Search and Recommender Systems | Mountain View, CA | - | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162623368?utm_source=Simplify&ref=Simplify) |
-| LinkedIn | Information Security Engineering Intern (Detection & Response), Summer 2027 | Sunnyvale, CA | - | [Apply](https://zapply.jobs/l/d/sr-LinkedIn3-744000166069249?s=gh-internships-2027) |
 | LinkedIn | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA | Dec 08 | [Apply](https://go.vansh.nyc/1Vf?s=y) |
 | Lyft | Applied Scientist Intern, PhD (Summer 2027) | San Francisco, CA | Sep 28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) |
 | Lyft | Business Systems Engineer Intern, Finance Technology (Summer 2027) | Toronto, Canada | Sep 28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 | Lyft | Content Design Intern (Summer 2027) | Toronto, Canada | Sep 24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
 | Lyft | Data Engineer Intern | Toronto, Canada | Sep 11 | [Apply](https://go.vansh.nyc/Ql?s=y) |
-| Lyft | Data Engineer Intern (Summer 2027) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - Toronto) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
@@ -238,6 +293,8 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Lyft | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | Lyft | Software Engineer Intern, Test Automation | Montreal, Canada | Oct 19 | [Apply](https://go.vansh.nyc/RT?s=y) |
 | Lyft | UX Research Intern (Summer 2027) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
+| Mastercard | Software Engineer Intern | Vancouver, Canada | Dec 13 | [Apply](https://go.vansh.nyc/20d?s=y) |
+| Mastercard | Software Engineer Intern | Vancouver, BC, Canada | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620?utm_source=Simplify&ref=Simplify) |
 | Mastercard | Software Engineer Intern | Toronto, ON, Canada | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619?utm_source=Simplify&ref=Simplify) |
 | Meta | Research Intern — Neural Network Training and Hardware-Software Co-Design | Burlingame, CA | - | [Apply](https://www.metacareers.com/jobs/1560905132724186) |
 | Meta | Software Engineer Intern - Machine Learning - PhD | Sunnyvale, CA +4 | - | [Apply](https://www.metacareers.com/jobs/2180490782513668) |
@@ -252,6 +309,7 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Microsoft | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114605?utm_source=Simplify&ref=Simplify) |
 | Microsoft | Research Intern - AI Software Systems | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075527) |
 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA Mountain View, CA United States | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557132582?utm_source=Simplify&ref=Simplify) |
+| Microsoft | Research Intern - Data Accelerator Pathfinding | Hillsboro, OR Mountain View, CA United States | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138196?utm_source=Simplify&ref=Simplify) |
 | Microsoft | Research Intern - Deep Learning Group | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557076095?utm_source=Simplify&ref=Simplify) |
 | Microsoft | Research Intern - Efficient AI Software Systems | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557041731) |
 | Microsoft | Research Intern - Firmware Security | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075140) |
@@ -264,7 +322,6 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Microsoft | Research Intern, AI/Machine Learning Numerics & Efficiency | Redmond, WA Mountain View, CA | Nov 19 | [Apply](https://go.vansh.nyc/1Dx?s=y) |
 | Microsoft | Research Intern, Computer Vision and Deep Learning | Redmond, WA | Nov 18 | [Apply](https://go.vansh.nyc/1Cv?s=y) |
 | Microsoft | Research Intern, Firmware Security | Redmond, WA | Nov 17 | [Apply](https://go.vansh.nyc/1BR?s=y) |
-| Microsoft | Researcher Intern - Coreai | Redmond, WA Mountain View, CA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557027387?utm_source=Simplify&ref=Simplify) |
 | Microsoft | Security Assurance Intern | Redmond, WA | Sep 11 | [Apply](https://go.vansh.nyc/15H?s=y) |
 | Microsoft | Security Research Intern | Redmond, WA | Oct 22 | [Apply](https://go.vansh.nyc/eB?s=y) |
 | Microsoft | Software Engineer Intern | Aliso Viejo, CA | Nov 02 | [Apply](https://go.vansh.nyc/19z?s=y) |
@@ -328,7 +385,6 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | NVIDIA | Product Manager MBA Intern - Enterprise AI | Santa Clara, CA | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Research and Engineering Intern - Agentic Systems Intelligence | Austin, TX Redmond, WA Santa Clara, CA | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Research Intern - AI Agent Evaluation and Generation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956?utm_source=Simplify&ref=Simplify) |
-| NVIDIA | Research Intern - Monai-Physio | Durham, NC | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Research Intern - Robotic Perception and Learning | Seattle, WA Redmond, WA Santa Clara, CA | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Software Engineer Intern - AI Inference Systems | Canada Remote in Canada | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Software Engineer Intern, AI Inference Systems | Remote Canada | Dec 01 | [Apply](https://go.vansh.nyc/1PF?s=y) |
@@ -341,8 +397,7 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | NVIDIA | Systems Software Intern, Aerial PHY | Santa Clara, CA | Oct 18 | [Apply](https://go.vansh.nyc/Rp?s=y) |
 | NVIDIA | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA | Nov 20 | [Apply](https://go.vansh.nyc/1Gd?s=y) |
 | NVIDIA | VLSI CAD Timing Intern - Applied AI | Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799?utm_source=Simplify&ref=Simplify) |
-| NVIDIA | VLSI Timing Methodology Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798?utm_source=Simplify&ref=Simplify) |
-| Oracle | OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville - TN - Summer 2027 | Nashville, TN | - | [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642) |
+| Oracle | Intern Conversion - Platform Software Engineer | USA | - | [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353768) |
 | Palantir | Deployment Strategist, Internship | Paris, France | May 11 | [Apply](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) |
 | Palantir | Deployment Strategist, Internship - US Government | Honolulu, HI | Dec 11 | [Apply](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) |
 | Palantir | Finance Operator Intern | New York, NY | Oct 31 | [Apply](https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69) |
@@ -396,7 +451,6 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Pinterest | Software Engineer Intern - AI Enablement - USA | San Francisco, CA +1 | - | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | Pinterest | Software Engineer Intern, AI Enablement | San Francisco, CA Seattle, WA | Dec 07 | [Apply](https://go.vansh.nyc/1U7?s=y) |
 | Qualcomm | AI and DSP Applications Engineer Intern | Markham, Canada | Oct 22 | [Apply](https://go.vansh.nyc/fy?s=y) |
-| Qualcomm | AI and DSP Applications Engineer Intern | Markham, ON, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446721686396?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | AI Software Engineering Co-op | Toronto, Canada | Oct 29 | [Apply](https://go.vansh.nyc/ZK?s=y) |
 | Qualcomm | AI Software Systems Co-op | Toronto, Canada | Oct 29 | [Apply](https://go.vansh.nyc/ZL?s=y) |
 | Qualcomm | AI/Machine Learning Intern | Markham, Canada | Nov 17 | [Apply](https://go.vansh.nyc/1Bt?s=y) |
@@ -483,12 +537,16 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Robinhood | Product Design Intern (Summer 2027) | New York, NY | Dec 01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
 | Robinhood | Product Regulatory and Privacy Intern (Summer 2027) | New York, NY; Washington, DC | Dec 01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
 | Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&ref=Simplify) |
+| Robinhood | Software Engineering Intern - Android - Summer 2027 | Menlo Park, CA +1 | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) |
 | Robinhood | Software Engineering Intern - iOS - Summer 2027 | Menlo Park, CA | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 | Robinhood | Software Engineering Intern, iOS | Menlo Park, CA | Dec 01 | [Apply](https://go.vansh.nyc/1Np?s=y) |
 | Roblox | [2027] Applied Scientist - PhD Intern | San Mateo, CA, United States | Oct 08 | [Apply](https://careers.roblox.com/jobs/8242621?gh_jid=8242621) |
 | Roblox | [2027] Data Scientist - PhD Intern | San Mateo, CA, United States | Oct 08 | [Apply](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) |
 | Roblox | Software Engineer Intern - Engine | Vancouver, BC, Canada | - | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080&utm_source=Simplify&ref=Simplify) |
 | Roblox | Software Engineer Intern, Engine | Vancouver, Canada | Nov 18 | [Apply](https://go.vansh.nyc/1Cn?s=y) |
+| Salesforce | AI Builder Intern | New York, NY | Dec 14 | [Apply](https://go.vansh.nyc/209?s=y) |
+| Salesforce | AI Builder Intern | NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300?utm_source=Simplify&ref=Simplify) |
+| Salesforce | AI Builder Intern | NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1?utm_source=Simplify&ref=Simplify) |
 | Salesforce | AI Labs Intern, Emerging Talent | San Francisco, CA Seattle, WA | Oct 30 | [Apply](https://go.vansh.nyc/10J?s=y) |
 | Salesforce | AI Research Intern | Palo Alto, CA | Oct 20 | [Apply](https://go.vansh.nyc/cG?s=y) |
 | Salesforce | AI Research Intern | Palo Alto, CA | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1?utm_source=Simplify&ref=Simplify) |
@@ -497,6 +555,9 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Salesforce | Software Engineer Intern | SF Bellevue, WA | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1?utm_source=Simplify&ref=Simplify) |
 | Salesforce | Software Engineer Intern | SF Bellevue, WA | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911?utm_source=Simplify&ref=Simplify) |
 | Salesforce | Software Engineer Intern, Security/Government | San Francisco, CA Bellevue, WA | Oct 19 | [Apply](https://go.vansh.nyc/bA?s=y) |
+| Salesforce | Software Engineering Apprentice | Ireland - Dublin | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Software-Engineering-Apprentice_JR369472) |
+| Salesforce | Summer 2027 Intern - AI Builder | New York - New York | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) |
+| Salesforce | Summer 2027 Intern - AI Research | Singapore - Singapore | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) |
 | Salesforce | Summer 2027 Intern - Demand & Delivery | Indiana - Indianapolis | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1) |
 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | California, USA +2 | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | California San Francisco | - | [Apply](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR364927?s=gh-internships-2027) |
@@ -505,7 +566,11 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | Salesforce | Summer 2027 Intern - Software Engineer | California, USA +9 | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1) |
 | Salesforce | Summer 2027 Intern - Software Engineer - Security/Government | California, USA +2 | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) |
 | Snap | Generative Media Research Intern | Los Angeles, CA | Oct 14 | [Apply](https://go.vansh.nyc/9o?s=y) |
+| Snap | Machine Learning Engineer Intern | LA Bellevue, WA Sunnyvale, CA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI?utm_source=Simplify&ref=Simplify) |
+| Snap | Research Intern | Bellevue, WA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI?utm_source=Simplify&ref=Simplify) |
 | Snap | Research Intern | Bellevue, WA | - | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689?utm_source=Simplify&ref=Simplify) |
+| Snap | Software Engineer Intern - Summer 2027 | Los Angeles, CA +3 | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
+| Snap | Software Engineer Intern - Summer 2027 | 4 locations LA NYC Bellevue, WA Sunnyvale, CA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify) |
 | Snowflake | Product Management Intern | Menlo Park, CA | - | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true&utm_source=Simplify&ref=Simplify) |
 | Stripe | High School Internship - Software Engineering - Summer 2027 | Seattle, WA | - | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
 | TikTok | Agentic AI Decision Platform Software Engineer - Intern - TikTok BRIC - 2027 Start - PhD | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7705012688944810245) |
@@ -529,7 +594,6 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | TikTok | Frontend Engineer Intern, Ads Interface | San Jose, CA | Nov 01 | [Apply](https://go.vansh.nyc/17T?s=y) |
 | TikTok | Frontend Engineer Intern, Global CRM | San Jose, CA | Aug 04 | [Apply](https://go.vansh.nyc/60?s=y) |
 | TikTok | Frontend Engineer Intern, TikTok-Open Platform | San Jose, CA | Aug 04 | [Apply](https://go.vansh.nyc/6k?s=y) |
-| TikTok | Frontend Software Engineer Intern, Ads Measurement Signal and Privacy | San Jose, CA | Aug 04 | [Apply](https://go.vansh.nyc/6t?s=y) |
 | TikTok | Fullstack Software Engineer Intern, Global E-Commerce | San Jose, CA | Nov 01 | [Apply](https://go.vansh.nyc/18i?s=y) |
 | TikTok | GEO Content Product Manager Intern | San Jose, CA | Nov 06 | [Apply](https://go.vansh.nyc/1lW?s=y) |
 | TikTok | GEO Content Product Manager Intern | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7696000178264361269?utm_source=Simplify&ref=Simplify) |
@@ -583,7 +647,6 @@ _Target season: Summer 2027. Last checked 2026-12-14. Postings are not filtered 
 | TikTok | Software Engineer - Intern - TikTok Search - 2027 Start | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7704696088079010053) |
 | TikTok | Software Engineer Intern - Recommendation Infra - Performance Efficiency - 2027 Fall | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7675163472469444917) |
 | TikTok | Software Engineer Intern - Recommendation Infra - Performance Efficiency - 2027 Summer | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7675159726676101381) |
-| TikTok | Software Engineer Intern - Recommendation Performance Efficiency | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7673636206961641781?utm_source=Simplify&ref=Simplify) |
 | TikTok | Software Engineer Intern - TikTok AI Search & Visual Search Infra Team - 2027 Summer | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7676276048527214901) |
 | TikTok | Software Engineer Intern - TikTok Search Architecture - 2027 Fall | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7675524738811218229) |
 | TikTok | Software Engineer Intern - TikTok Search Architecture - 2027 Summer | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7675517686256863541) |
