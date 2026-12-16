@@ -1,8 +1,8 @@
 {
   "version": 1,
   "last_run": "2026-12-16",
-  "updated_at": "2026-12-16T06:20:05",
-  "count": 2400,
+  "updated_at": "2026-12-16T21:31:17",
+  "count": 2410,
   "seen": {
     "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Intern---Returnship---RMO_R171621": {
       "source": "Adobe (workday)",
@@ -823,6 +823,16 @@
       "posted": null,
       "first_seen": "2026-10-07",
       "last_seen": "2026-12-05"
+    },
+    "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027": {
+      "source": "SimplifyJobs",
+      "company": "Amazon",
+      "role": "Associate Delivery Consultant Intern - Professional Services A2C Delivery",
+      "url": "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027?utm_source=Simplify&ref=Simplify",
+      "location": "London, UK",
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     "https://amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027": {
       "source": "SimplifyJobs",
@@ -1782,6 +1792,16 @@
       "location": "Hillsboro, OR Mountain View, CA United States",
       "posted": null,
       "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16"
+    },
+    "https://apply.careers.microsoft.com/careers/job/1970393557138809": {
+      "source": "SimplifyJobs",
+      "company": "Microsoft",
+      "role": "Research Intern - Multiple Teams",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809?utm_source=Simplify&ref=Simplify",
+      "location": "Cambridge, UK",
+      "posted": null,
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     },
     "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0": {
@@ -6990,6 +7010,26 @@
       "role": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/225?s=y",
       "location": "San Francisco, CA",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "https://go.vansh.nyc/22F?s=y": {
+      "source": "vanshb03",
+      "company": "TikTok",
+      "role": "Software Engineer Intern, Video-on-Demand Algorithm",
+      "url": "https://go.vansh.nyc/22F?s=y",
+      "location": "San Jose, CA",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "https://go.vansh.nyc/22V?s=y": {
+      "source": "vanshb03",
+      "company": "Amazon",
+      "role": "NLP Engineer Intern, Artificial General Intelligence",
+      "url": "https://go.vansh.nyc/22V?s=y",
+      "location": "Boston, MA",
       "posted": "2026-12-15",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
@@ -14734,6 +14774,16 @@
       "first_seen": "2026-08-06",
       "last_seen": "2026-12-02"
     },
+    "https://lifeattiktok.com/search/7670281449669790005": {
+      "source": "SimplifyJobs",
+      "company": "TikTok",
+      "role": "Software Engineer Intern - Video-on-Demand Algorithm",
+      "url": "https://lifeattiktok.com/search/7670281449669790005?utm_source=Simplify&ref=Simplify",
+      "location": "San Jose, CA",
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
     "https://lifeattiktok.com/search/7670285031018432773": {
       "source": "SimplifyJobs",
       "company": "TikTok",
@@ -19334,6 +19384,16 @@
       "first_seen": "2026-08-28",
       "last_seen": "2026-09-02"
     },
+    "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2": {
+      "source": "SimplifyJobs",
+      "company": "Salesforce",
+      "role": "Finance Intern - Finance Operations Associate",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2?utm_source=Simplify&ref=Simplify",
+      "location": "Indianapolis, IN Atlanta, GA",
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
     "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1": {
       "source": "SimplifyJobs",
       "company": "Salesforce",
@@ -19392,6 +19452,16 @@
       "location": "SF Bellevue, WA",
       "posted": null,
       "first_seen": "2026-10-20",
+      "last_seen": "2026-12-16"
+    },
+    "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1": {
+      "source": "SimplifyJobs",
+      "company": "Salesforce",
+      "role": "Finance Intern - Finance Operations Associate",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1?utm_source=Simplify&ref=Simplify",
+      "location": "Indianapolis, IN Atlanta, GA",
+      "posted": null,
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     },
     "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300": {
@@ -19624,6 +19694,16 @@
       "first_seen": "2026-09-19",
       "last_seen": "2026-09-20"
     },
+    "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1": {
+      "source": "Salesforce (workday)",
+      "company": "Salesforce",
+      "role": "Summer 2027 Intern - Slack Research, PhD",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
+      "location": "California - San Francisco",
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
     "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1": {
       "source": "Salesforce (workday)",
       "company": "Salesforce",
@@ -19663,6 +19743,16 @@
       "posted": null,
       "first_seen": "2026-09-30",
       "last_seen": "2026-11-15"
+    },
+    "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193": {
+      "source": "Salesforce (workday)",
+      "company": "Salesforce",
+      "role": "Data Analyst Interns",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
+      "location": "France - Paris",
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Science---Analytics-Intern--Alliances---Channels---February-2027_JR368786-1": {
       "source": "Salesforce (workday)",
@@ -19764,6 +19854,16 @@
       "first_seen": "2026-09-01",
       "last_seen": "2026-09-09"
     },
+    "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715": {
+      "source": "Salesforce (workday)",
+      "company": "Salesforce",
+      "role": "Summer 2027 Intern - Software Engineer",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
+      "location": "2 Locations",
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
     "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932": {
       "source": "Salesforce (workday)",
       "company": "Salesforce",
@@ -19809,10 +19909,10 @@
       "company": "Salesforce",
       "role": "Summer 2027 Intern - Finance Operations Associate",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
-      "location": "3 Locations",
+      "location": "2 Locations",
       "posted": null,
       "first_seen": "2026-09-11",
-      "last_seen": "2026-11-09"
+      "last_seen": "2026-12-16"
     },
     "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1": {
       "source": "Salesforce (workday)",
@@ -23542,7 +23642,7 @@
       "location": "Fulton, Maryland, US",
       "posted": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033710?s=gh-internships-2027": {
       "source": "zapplyjobs",
@@ -23552,7 +23652,7 @@
       "location": "Fulton Maryland US",
       "posted": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     "https://zapply.jobs/l/d/workday-intel-external-JR0286502?s=gh-internships-2027": {
       "source": "zapplyjobs",
