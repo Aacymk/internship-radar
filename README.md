@@ -15,61 +15,19 @@ and is remembered from then on.
 
 <!-- RADAR:START -->
 
-### Tracking 688 open internship posting(s)
+### Tracking 632 open internship posting(s)
 
-_Target season: Summer 2027. Last checked 2026-12-19. Postings are not filtered by season or role — you see everything at the companies you follow._
+_Target season: Summer 2027. Last checked 2026-12-20. Postings are not filtered by season or role — you see everything at the companies you follow._
 
-**44 new since the last check:**
+**2 new since the last check:**
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
-| Amazon | Junior Software Development Engineer Intern | San Diego, CA | Dec 18 | [Apply](https://go.vansh.nyc/25v?s=y) |
-| Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Dec 18 | [Apply](https://go.vansh.nyc/25C?s=y) |
-| Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | Dec 18 | [Apply](https://go.vansh.nyc/25E?s=y) |
-| Amazon | Junior Software Development Engineer Intern | Tempe, AZ | - | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | - | [Apply](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern | San Diego, CA | - | [Apply](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | - | [Apply](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | - | [Apply](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | - | [Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | - | [Apply](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA Bellevue, WA | - | [Apply](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington County, Arlington, VA Herndon, VA | - | [Apply](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | - | [Apply](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Vancouver, BC, Canada | - | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | - | [Apply](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada | Dec 18 | [Apply](https://go.vansh.nyc/25w?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Detroit, MI | Dec 18 | [Apply](https://go.vansh.nyc/25x?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Portland, OR | Dec 18 | [Apply](https://go.vansh.nyc/25y?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Arlington, VA Herndon, VA | Dec 18 | [Apply](https://go.vansh.nyc/25z?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Sunnyvale, CA | Dec 18 | [Apply](https://go.vansh.nyc/25A?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Seattle, WA Bellevue, WA | Dec 18 | [Apply](https://go.vansh.nyc/25B?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Austin, TX | Dec 18 | [Apply](https://go.vansh.nyc/25D?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | New York, NY | Dec 18 | [Apply](https://go.vansh.nyc/25F?s=y) |
-| Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Santa Cruz, CA | Dec 18 | [Apply](https://go.vansh.nyc/25G?s=y) |
-| Amazon | Software Engineer Intern | San Francisco, CA | Dec 04 | [Apply](https://go.vansh.nyc/25H?s=y) |
-| Capital One | Sr. Associate - Students & Grads - Early Internship Program Manager | 2 Locations | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Associate---Students---Grads---Early-Internship-Program-Manager_R1008043-1) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern | San Jose, CA | - | [Apply](https://careers.cisco.com/global/en/job/2025924?utm_source=Simplify&ref=Simplify) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern | 4 locations Research Triangle Park, Durham, NC Milpitas, CA SF San Jose, CA | - | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify) |
-| Cisco | Software Engineer Full Stack / Backend I (Intern) – United States | San Jose, California | - | [Apply](https://careers.cisco.com/global/en/job/CISCISGLOBAL2025924EXTERNALENGLOBAL/Software-Engineer-Full-Stack-Backend-I-Intern-United-States?utm_source=zapply) |
-| Cisco | Software Engineer Full Stack / Backend I - Intern - United States | San Jose, CA +3 | - | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) |
-| Cloudflare | Intern Program Manager (12 month contract) | Hybrid | Dec 18 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
-| Cloudflare | Intern Program Manager (12 month contract) | Hybrid | Dec 18 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) |
-| Intel | AI/LLM Engineering PhD Intern | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233) |
-| Intel | Business Operations Intern | Virtual United Kingdom | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Virtual-United-Kingdom/Business-Operations-Intern_JR0289969-1) |
-| Intel | Facilities Technician Intern | US, Arizona, Phoenix | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975) |
-| Intel | People and Training Programs Support Student - Kiryat Gat | Israel, Kiryat-Gat | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071) |
-| Mastercard | Associate Consultant Intern, Summer 2027 – Athens, Greece | Athens, Greece | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1) |
-| Mastercard | Associate Consultant Intern, Summer 2027 – Budapest, Hungary | Budapest, Hungary | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Budapest-Hungary/Associate-Consultant-Intern--Summer-2027---Budapest--Hungary_R-287696-1) |
-| Microsoft | Research Intern - AI Systems Architecture & Codesign | Redmond, WA Mountain View, CA United States | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557140508?utm_source=Simplify&ref=Simplify) |
-| Salesforce | Product & Program Management Intern | SF NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=Simplify&ref=Simplify) |
-| Salesforce | Product & Program Management Intern | SF NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808?utm_source=Simplify&ref=Simplify) |
-| Salesforce | Summer 2027 Intern - Product & Program Management | 2 Locations | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) |
-| Uber | Software Engineering Intern (PhD) | San Francisco, CA, United States | - | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243?utm_source=zapply) |
-| Uber | Software Engineering Intern - PhD | San Francisco, CA +2 | - | [Apply](https://www.uber.com/global/en/careers/list/306243) |
+| Qualcomm | Automotive Engineer Intern | San Diego, CA | Sep 17 | [Apply](https://go.vansh.nyc/265?s=y) |
+| Qualcomm | Government Technologies Engineering Intern, Qgov | Boulder, CO San Diego, CA | Sep 17 | [Apply](https://go.vansh.nyc/264?s=y) |
 
 <details>
-<summary>All 688 tracked postings</summary>
+<summary>All 632 tracked postings</summary>
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
@@ -236,13 +194,10 @@ _Target season: Summer 2027. Last checked 2026-12-19. Postings are not filtered 
 | Cisco | Data Engineer I Intern | Research Triangle Park, NC | Nov 30 | [Apply](https://go.vansh.nyc/1Mm?s=y) |
 | Cisco | Software Consulting Engineer I Intern | Research Triangle Park, NC | Sep 30 | [Apply](https://go.vansh.nyc/fX?s=y) |
 | Cisco | Software Engineer Embedded Systems I Intern | San Jose, CA Austin, TX Research Triangle Park, NC | Nov 10 | [Apply](https://go.vansh.nyc/1sE?s=y) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern | San Jose, CA | - | [Apply](https://careers.cisco.com/global/en/job/2025924?utm_source=Simplify&ref=Simplify) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern | 4 locations Research Triangle Park, Durham, NC Milpitas, CA SF San Jose, CA | - | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify) |
 | Cisco | Software Engineer Full Stack / Backend I (Intern) – United States | San Jose California US | - | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=zapply) |
 | Cisco | Software Engineer Full Stack / Backend I (Intern) – United States | San Jose, California | - | [Apply](https://careers.cisco.com/global/en/job/CISCISGLOBAL2025924EXTERNALENGLOBAL/Software-Engineer-Full-Stack-Backend-I-Intern-United-States?utm_source=zapply) |
-| Cisco | Software Engineer Full Stack / Backend I - Intern - United States | San Jose, CA +3 | - | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) |
-| Cloudflare | Intern Program Manager (12 month contract) | Hybrid | Dec 18 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
 | Cloudflare | Intern Program Manager (12 month contract) | Hybrid | Dec 18 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) |
+| Cloudflare | Intern Program Manager (12 month contract) | Hybrid | Dec 18 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
 | Cloudflare | People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027) | In-Office | Nov 17 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) |
 | Cloudflare | Product Manager Intern | London, UK | - | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8328914?utm_source=Simplify&ref=Simplify) |
 | Cloudflare | Product Manager Intern | Austin, TX | - | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8274790?utm_source=Simplify&ref=Simplify) |
@@ -283,63 +238,16 @@ _Target season: Summer 2027. Last checked 2026-12-19. Postings are not filtered 
 | Figma | Software Engineer Intern - Summer 2027 | San Francisco, CA +1 | - | [Apply](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) |
 | Google | Software Engineering Intern - PhD - Summer 2027 | Mountain View, CA +29 | - | [Apply](https://www.google.com/about/careers/applications/jobs/results/91436104816698054) |
 | Intel | Agentic AI - Data Science & Analytics (Graduate Intern) | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044?utm_source=zapply) |
-| Intel | Agentic AI - Data Science & Analytics (Graduate Intern) | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) |
-| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
 | Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) |
-| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
-| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) |
-| Intel | AI intern | PRC, Shenzhen | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shenzhen/AI-intern_JR0289828) |
-| Intel | AI Software Development Intern | Poland, Gdansk | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/AI-Software-Development-Intern_JR0288895) |
-| Intel | AI Software Engineer Intern | PRC, Shanghai | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) |
-| Intel | AI-Driven Physical Design Engineering (PhD Intern) | 5 Locations | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661) |
-| Intel | AI/LLM Engineering PhD Intern | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233) |
-| Intel | Business Operations Intern | Virtual United Kingdom | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Virtual-United-Kingdom/Business-Operations-Intern_JR0289969-1) |
-| Intel | Compiler Development Intern | Poland, Gdansk | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478) |
-| Intel | Compiler Engineering Graduate Intern | Canada, Toronto | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933) |
+| Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
 | Intel | Data Science and Analytics Graduate Intern New 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857?utm_source=zapply) |
 | Intel | Design Verification Engineer Intern | 4 locations Austin, TX Santa Clara, CA Hillsboro, OR Fort Collins, CO | Nov 23 | [Apply](https://go.vansh.nyc/1M3?s=y) |
-| Intel | Facilities Engineering Intern (Electrical Power) | Malaysia, Kulim | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Facilities-Engineering-Intern--Electrical-Power-_JR0288859) |
-| Intel | Facilities Services Undergraduate Intern | US, Arizona, Phoenix | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065) |
-| Intel | Facilities Technician Intern | US, New Mexico, Albuquerque | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Facilities-Technician-Intern_JR0286923) |
-| Intel | Facilities Technician Intern | US, Arizona, Phoenix | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975) |
-| Intel | Facilities Water Treatment Technician Intern | US, New Mexico, Albuquerque | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Facilities-Water-Treatment-Technician-Intern_JR0287403) |
 | Intel | Firmware Development Undergraduate Engineer Intern | Santa Clara, CA Hillsboro, OR Folsom, CA | Dec 13 | [Apply](https://go.vansh.nyc/20J?s=y) |
-| Intel | Foundry APAC Debug and Failure Analysis Technology Development Fault Isolation Intern | Malaysia, Penang | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Foundry-APAC-Debug-and-Failure-Analysis-Technology-Development-Fault-Isolation-Intern_JR0289614) |
-| Intel | Graduate Technical Intern - Foundry Construction Engineering | US, Arizona, Phoenix | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1) |
 | Intel | High Speed SerDes Logic Design Intern | Toronto, Canada | Dec 16 | [Apply](https://go.vansh.nyc/23S?s=y) |
-| Intel | Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat | Israel, Kiryat-Gat | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427) |
-| Intel | Industrial/Manufacturing Engineering Intern | Ireland, Leixlip | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Leixlip/Industrial-Manufacturing-Engineering-Intern_JR0289615) |
-| Intel | Intel Foundry/PCC Semiconductor Manufacturing Student Technician – ICE Program | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Foundry-PCC-Semiconductor-Manufacturing-Student-Technician---ICE-Program_JR0288600) |
-| Intel | Intern Software QA Test Engineer | Poland, Gdansk | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Intern-Software-QA-Test-Engineer_JR0288220) |
-| Intel | IT LTG Student Systems Analyst | Costa Rica, San Jose | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/IT-LTG-Student-Systems-Analyst_JR0288638) |
-| Intel | Linux Kernel Engineering Intern | Poland, Gdansk | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698) |
-| Intel | Manufacturing Technician Intern | Malaysia, Kulim | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Manufacturing-Technician-Intern_JR0289900) |
-| Intel | Mechanical\Materials\Chemical Engineering Student for Intel Kiryat Gat | Israel, Kiryat-Gat | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Mechanical-Materials-Chemical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289159) |
-| Intel | Module Engineer PhD Intern New 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951) |
-| Intel | Module Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern-New-2027_JR0287021) |
-| Intel | New Mexico WPM Manufacturing Technician Internship | US, New Mexico, Albuquerque | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/New-Mexico-WPM-Manufacturing-Technician-Internship_JR0285454) |
-| Intel | Package Failure Analysis Engineer Intern | Malaysia, Kulim | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Package-Failure-Analysis-Engineer-Intern_JR0289210) |
-| Intel | People and Training Programs Support Student - Kiryat Gat | Israel, Kiryat-Gat | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071) |
-| Intel | PnP Lab Eng. Intern Worker | Costa Rica, San Jose | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/PnP-Lab-Eng-Intern-Worker_JR0289168) |
-| Intel | Practical Engineering Student -  Kiryat Gat | Israel, Kiryat-Gat | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401) |
-| Intel | Practical Engineering Student for Intel Kiryat Gat | Israel, Kiryat-Gat | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554) |
-| Intel | Practical Engineering Student Working in Shifts - Kiryat Gat | Israel, Kiryat-Gat | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426) |
-| Intel | Process Integ and Yield Eng PhD Intern Grade 029 new 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029-new-2027_JR0288083) |
-| Intel | Process Integration and Yield Eng PhD Intern, 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Process-Integration-and-Yield-Eng-PhD-Intern--2027_JR0288068) |
-| Intel | Research PhD Intern - AI Systems | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305) |
-| Intel | Research Scientist Intern - Graphics, ML (m/f/d) | Germany, Munich | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) |
 | Intel | SCPO Supply Chain Planning and AI Intern | California Folsom | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879?utm_source=zapply) |
-| Intel | Silicon Design - Flows and Methodology Intern | Mexico, Guadalajara | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Mexico-Guadalajara/Silicon-Design---Flows-and-Methodology-Intern_JR0286647) |
-| Intel | SOC Design Verification Intern (2026 intern) | US, California, Santa Clara | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
 | Intel | Software Engineer Intern | Hillsboro, OR | Dec 13 | [Apply](https://go.vansh.nyc/211?s=y) |
 | Intel | Software Engineer Undergraduate Intern | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009?utm_source=zapply) |
-| Intel | Software Engineering - PhD Intern | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1) |
-| Intel | Software Engineering Intern | Poland, Gdansk | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982) |
 | Intel | Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1) |
-| Intel | Software Solutions Eng Intern | Ireland, Leixlip | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) |
-| Intel | Software Solutions Engineering Intern | PRC, Beijing | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838) |
-| Intel | Yield Defect Metrology Engineering Intern | Malaysia, Penang | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Yield-Defect-Metrology-Engineering-Intern_JR0289000-1) |
-| Intel | Yield Defect Metrology Technician Undergraduate Intern | Malaysia, Penang | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Yield-Defect-Metrology-Technician-Undergraduate-Intern_JR0288999) |
 | JP Morgan Chase | Applied AI Intern - HR CDAO | NYC | - | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549?utm_source=Simplify&ref=Simplify) |
 | JP Morgan Chase | Consumer & Community Banking Intern | Palo Alto, CA Columbus, OH NYC | - | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807923?utm_source=Simplify&ref=Simplify) |
 | JP Morgan Chase | Machine Learning Intern - NLP | London, UK | - | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793?utm_source=Simplify&ref=Simplify) |
@@ -370,11 +278,6 @@ _Target season: Summer 2027. Last checked 2026-12-19. Postings are not filtered 
 | Lyft | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | Lyft | Software Engineer Intern, Test Automation | Montreal, Canada | Oct 19 | [Apply](https://go.vansh.nyc/RT?s=y) |
 | Lyft | UX Research Intern (Summer 2027) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
-| Mastercard | Associate Consultant Intern, Summer 2027 – Athens, Greece | Athens, Greece | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1) |
-| Mastercard | Associate Consultant Intern, Summer 2027 – Budapest, Hungary | Budapest, Hungary | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Budapest-Hungary/Associate-Consultant-Intern--Summer-2027---Budapest--Hungary_R-287696-1) |
-| Mastercard | Associate Consultant Intern, Summer 2027 – Saudi Arabia | Riyadh, Saudi Arabia | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Consultant-Intern--Summer-2027---Saudi-Arabia_R-287594-2) |
-| Mastercard | Global Markets Summer Internship 2027 - Product Management intern & Sales Analyst Intern - Dubai, UAE (UAE Nationals Preferred) | Dubai, United Arab Emirates | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Global-Markets-Summer-Internship-2027---Product-Management-intern---Sales-Analyst-Intern---Dubai--UAE--UAE-Nationals-Preferred-_R-287598-2) |
-| Mastercard | Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred) | Dubai, United Arab Emirates | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Product-Management-Intern--Summer-2027---Dubai--UAE--UAE-Nationals-Preferred-_R-287599-1) |
 | Mastercard | Software Engineer Intern | Vancouver, Canada | Dec 13 | [Apply](https://go.vansh.nyc/20d?s=y) |
 | Mastercard | Software Engineer Intern | Vancouver, BC, Canada | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620?utm_source=Simplify&ref=Simplify) |
 | Mastercard | Software Engineer Intern | Toronto, ON, Canada | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619?utm_source=Simplify&ref=Simplify) |
@@ -464,17 +367,14 @@ _Target season: Summer 2027. Last checked 2026-12-19. Postings are not filtered 
 | NVIDIA | Math Libraries Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Math Libraries Intern, cuEST | Santa Clara, CA | Nov 02 | [Apply](https://go.vansh.nyc/1bE?s=y) |
 | NVIDIA | PhD Research Intern - Agentic Cybersecurity | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=Simplify&ref=Simplify) |
-| NVIDIA | PhD Research Intern - AI for Climate and Weather Simulation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | PhD Research Intern, Agentic Cybersecurity - Summer 2027 | US, CA, Santa Clara | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=zapply) |
 | NVIDIA | Product Management MBA Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334?utm_source=Simplify&ref=Simplify) |
-| NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management Space Compute MBA Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Research and Engineering Intern - Agentic Systems Intelligence | Austin, TX Redmond, WA Santa Clara, CA | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Research Intern - AI Agent Evaluation and Generation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956?utm_source=Simplify&ref=Simplify) |
-| NVIDIA | Research Intern - Robotic Perception and Learning | Seattle, WA Redmond, WA Santa Clara, CA | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Software Engineer Intern - AI Inference Systems | Canada Remote in Canada | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Software Engineer Intern, AI Inference Systems | Remote Canada | Dec 01 | [Apply](https://go.vansh.nyc/1PF?s=y) |
 | NVIDIA | Software Engineer Intern, Simulation Technology | Santa Clara, CA Canada United States | Nov 24 | [Apply](https://go.vansh.nyc/1LG?s=y) |
@@ -549,6 +449,7 @@ _Target season: Summer 2027. Last checked 2026-12-19. Postings are not filtered 
 | Qualcomm | Applied AI Engineer Intern | Markham, ON, Canada | Oct 21 | [Apply](https://go.vansh.nyc/el?s=y) |
 | Qualcomm | Applied AI Engineering Intern - Hardware Systems | Vancouver, BC, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446721678733?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | Applied AI Engineering Intern, Hardware Systems | Vancouver, BC, Canada | Oct 22 | [Apply](https://go.vansh.nyc/et?s=y) |
+| Qualcomm | Automotive Engineer Intern | San Diego, CA | Sep 17 | [Apply](https://go.vansh.nyc/265?s=y) |
 | Qualcomm | Automotive Engineering Intern | Markham, ON, Canada | Oct 16 | [Apply](https://go.vansh.nyc/aW?s=y) |
 | Qualcomm | Camera Design Engineering Intern | Vancouver, Canada | Oct 28 | [Apply](https://go.vansh.nyc/Yi?s=y) |
 | Qualcomm | Camera Design Implementation Intern | Vancouver, BC, Canada | Oct 22 | [Apply](https://go.vansh.nyc/es?s=y) |
@@ -577,6 +478,7 @@ _Target season: Summer 2027. Last checked 2026-12-19. Postings are not filtered 
 | Qualcomm | Firmware Engineer Intern, Embedded Software Engineering, Embedded Firmware and SDK Development | Toronto, Canada | Sep 17 | [Apply](https://go.vansh.nyc/II?s=y) |
 | Qualcomm | Firmware Engineering Intern | Toronto, Canada | Nov 09 | [Apply](https://go.vansh.nyc/1pw?s=y) |
 | Qualcomm | Firmware Engineering Intern | Toronto, ON, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614?utm_source=Simplify&ref=Simplify) |
+| Qualcomm | Government Technologies Engineering Intern, Qgov | Boulder, CO San Diego, CA | Sep 17 | [Apply](https://go.vansh.nyc/264?s=y) |
 | Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446722198182?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | GPU Compiler Development Intern, HW | Markham, Canada | Nov 18 | [Apply](https://go.vansh.nyc/1Cy?s=y) |
 | Qualcomm | Hardware Engineering Intern, CPU, GPU, SoC, Digital Design, DV | 5 locations San Diego, CA Austin, TX Boxborough, MA Tempe, AZ Santa Clara, CA | Oct 18 | [Apply](https://go.vansh.nyc/Ru?s=y) |
@@ -770,7 +672,11 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
 > Source unavailable this run - Adobe (workday): unavailable (HTTPStatusError: Client error '429 Too Many Requests' for url 'https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
+> Source unavailable this run - Intel (workday): unavailable (HTTPStatusError: Client error '429 Too Many Requests' for url 'https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
 > Source unavailable this run - eBay (workday): unavailable (HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
+> Source unavailable this run - Mastercard (workday): unavailable (HTTPStatusError: Client error '429 Too Many Requests' for url 'https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
 
 <!-- RADAR:END -->
