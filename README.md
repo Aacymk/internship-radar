@@ -15,20 +15,55 @@ and is remembered from then on.
 
 <!-- RADAR:START -->
 
-### Tracking 659 open internship posting(s)
+### Tracking 699 open internship posting(s)
 
-_Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered by season or role — you see everything at the companies you follow._
+_Target season: Summer 2027. Last checked 2026-12-25. Postings are not filtered by season or role — you see everything at the companies you follow._
 
-**3 new since the last check:**
+**38 new since the last check:**
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
-| Adobe | GTM AI Engineer Intern | San Jose, CA | Dec 22 | [Apply](https://go.vansh.nyc/28D?s=y) |
-| Adobe | GTM AI Engineer Intern | San Jose, CA | - | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=Simplify&ref=Simplify) |
-| Adobe | GTM AI Product Management Intern | San Jose, CA | - | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510?utm_source=Simplify&ref=Simplify) |
+| Amazon | Technical Product Manager Intern | Vancouver, BC, Canada | - | [Apply](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027?utm_source=Simplify&ref=Simplify) |
+| IBM | AI & Automation Data Scientist Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509&utm_source=Simplify&ref=Simplify) |
+| IBM | AI Foundations Research Intern - Research Scientist | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827&utm_source=Simplify&ref=Simplify) |
+| IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307&utm_source=Simplify&ref=Simplify) |
+| IBM | AI Software Engineer Intern | 4 locations San Jose, CA Durham, NC NYC Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&utm_source=Simplify&ref=Simplify) |
+| IBM | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern | Buffalo, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Modernization Developer Intern | Montreal, QC, Canada Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769&utm_source=Simplify&ref=Simplify) |
+| IBM | Back End Developer Intern | Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876&utm_source=Simplify&ref=Simplify) |
+| IBM | Customer Experience Developer Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Engineer Intern - AI & Analytics | Monroe, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Engineer Intern - Data Services | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Services Consultant Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574&utm_source=Simplify&ref=Simplify) |
+| IBM | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361&utm_source=Simplify&ref=Simplify) |
+| IBM | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558&utm_source=Simplify&ref=Simplify) |
+| IBM | Hardware and Systems Developer Intern | Austin, TX | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110&utm_source=Simplify&ref=Simplify) |
+| IBM | Hardware Developer Intern | Austin, TX | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094&utm_source=Simplify&ref=Simplify) |
+| IBM | Hardware Developer Intern - Supply Chain | Rochester, NY Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135&utm_source=Simplify&ref=Simplify) |
+| IBM | Intern Applied AI Specialist - Cloud Full Stack Development | Bedford, NS, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960&utm_source=Simplify&ref=Simplify) |
+| IBM | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416&utm_source=Simplify&ref=Simplify) |
+| IBM | Microsoft Agentic AI Engineer Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595&utm_source=Simplify&ref=Simplify) |
+| IBM | Power Firmware Developer Intern | Austin, TX Rochester, MN | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788&utm_source=Simplify&ref=Simplify) |
+| IBM | Product Manager Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Algorithms and Quantum Machine Learning Intern | Chicago, IL | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Control Distributed Runtime Intern | Cambridge, MA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Data Analyst Intern | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Data Scientist Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Error Correction Theory Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Performance and Demonstrations Intern | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798&utm_source=Simplify&ref=Simplify) |
+| IBM | Research Intern - Superconducting Circuit Design for Quantum Computing | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129&utm_source=Simplify&ref=Simplify) |
+| IBM | Software Developer Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&utm_source=Simplify&ref=Simplify) |
 
 <details>
-<summary>All 659 tracked postings</summary>
+<summary>All 699 tracked postings</summary>
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
@@ -147,6 +182,7 @@ _Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered 
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621264/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621265/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10619681/apply) |
+| Amazon | Technical Product Manager Intern | Vancouver, BC, Canada | - | [Apply](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027?utm_source=Simplify&ref=Simplify) |
 | Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | - | [Apply](https://jobs.apple.com/en-us/details/200700397?utm_source=Simplify&ref=Simplify) |
 | Apple | AI/ML Resident - Machine Intelligence Neural Design | Cupertino, CA | - | [Apply](https://jobs.apple.com/en-us/details/200700015?utm_source=Simplify&ref=Simplify) |
 | Apple | AI/ML Resident - Multimodal Intelligence | Cupertino, CA | - | [Apply](https://jobs.apple.com/en-us/details/200700448?utm_source=Simplify&ref=Simplify) |
@@ -160,7 +196,6 @@ _Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered 
 | Apple | Machine Learning and Artificial Intelligence Undergrad Intern | United States | May 21 | [Apply](https://go.vansh.nyc/19Z?s=y) |
 | Apple | Software Engineer Intern, Undergrad | United States | May 22 | [Apply](https://go.vansh.nyc/33?s=y) |
 | Apple | Software Engineering Intern, Masters | United States | May 22 | [Apply](https://go.vansh.nyc/32?s=y) |
-| Atlassian | AI Research Intern | SF | - | [Apply](https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job?utm_source=Simplify&ref=Simplify) |
 | Atlassian | Data Engineer Intern | Seattle, WA | Oct 05 | [Apply](https://go.vansh.nyc/1nT?s=y) |
 | Atlassian | Financial Data Analyst Intern | San Francisco, CA | Dec 01 | [Apply](https://go.vansh.nyc/1Py?s=y) |
 | Atlassian | Financial Data Analyst Intern | SF | - | [Apply](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?utm_source=Simplify&ref=Simplify) |
@@ -229,6 +264,43 @@ _Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered 
 | Google | Business Data Scientist Intern, PhD, Summer 2027 | United States | - | [Apply](https://www.google.com/about/careers/applications/jobs/results/134577198026629830?utm_source=zapply) |
 | Google | Data Scientist, Research Intern, PhD, Summer 2027 | United States | - | [Apply](https://www.google.com/about/careers/applications/jobs/results/89965613241246406?utm_source=zapply) |
 | Google | Software Engineering Intern, PhD, Summer 2027 | United States | - | [Apply](https://www.google.com/about/careers/applications/jobs/results/91436104816698054?utm_source=zapply) |
+| IBM | AI & Automation Data Scientist Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509&utm_source=Simplify&ref=Simplify) |
+| IBM | AI Foundations Research Intern - Research Scientist | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827&utm_source=Simplify&ref=Simplify) |
+| IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307&utm_source=Simplify&ref=Simplify) |
+| IBM | AI Software Engineer Intern | 4 locations San Jose, CA Durham, NC NYC Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&utm_source=Simplify&ref=Simplify) |
+| IBM | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern | Buffalo, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790&utm_source=Simplify&ref=Simplify) |
+| IBM | Application Modernization Developer Intern | Montreal, QC, Canada Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769&utm_source=Simplify&ref=Simplify) |
+| IBM | Back End Developer Intern | Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876&utm_source=Simplify&ref=Simplify) |
+| IBM | Customer Experience Developer Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Engineer Intern - AI & Analytics | Monroe, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Engineer Intern - Data Services | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824&utm_source=Simplify&ref=Simplify) |
+| IBM | Data Services Consultant Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574&utm_source=Simplify&ref=Simplify) |
+| IBM | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361&utm_source=Simplify&ref=Simplify) |
+| IBM | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558&utm_source=Simplify&ref=Simplify) |
+| IBM | Hardware and Systems Developer Intern | Austin, TX | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110&utm_source=Simplify&ref=Simplify) |
+| IBM | Hardware Developer Intern | Austin, TX | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094&utm_source=Simplify&ref=Simplify) |
+| IBM | Hardware Developer Intern - Supply Chain | Rochester, NY Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135&utm_source=Simplify&ref=Simplify) |
+| IBM | Intern Applied AI Specialist - Cloud Full Stack Development | Bedford, NS, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960&utm_source=Simplify&ref=Simplify) |
+| IBM | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416&utm_source=Simplify&ref=Simplify) |
+| IBM | Microsoft Agentic AI Engineer Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595&utm_source=Simplify&ref=Simplify) |
+| IBM | Power Firmware Developer Intern | Austin, TX Rochester, MN | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788&utm_source=Simplify&ref=Simplify) |
+| IBM | Product Manager Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Algorithms and Quantum Machine Learning Intern | Chicago, IL | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Control Distributed Runtime Intern | Cambridge, MA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Data Analyst Intern | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Data Scientist Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Error Correction Theory Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130&utm_source=Simplify&ref=Simplify) |
+| IBM | Quantum Performance and Demonstrations Intern | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798&utm_source=Simplify&ref=Simplify) |
+| IBM | Research Intern - Superconducting Circuit Design for Quantum Computing | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129&utm_source=Simplify&ref=Simplify) |
+| IBM | Software Developer Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&utm_source=Simplify&ref=Simplify) |
 | Intel | Agentic AI - Data Science & Analytics (Graduate Intern) | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044?utm_source=zapply) |
 | Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) |
 | Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
@@ -269,6 +341,7 @@ _Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered 
 | Intel | Process Integration and Yield Eng PhD Intern, 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Process-Integration-and-Yield-Eng-PhD-Intern--2027_JR0288068) |
 | Intel | Research PhD Intern - AI Systems | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305) |
 | Intel | Research Scientist Intern - Graphics, ML (m/f/d) | Germany, Munich | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) |
+| Intel | SCPO Supply Chain Planning and AI Intern | California Folsom | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879?utm_source=zapply) |
 | Intel | Silicon Design - Flows and Methodology Intern | Mexico, Guadalajara | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Mexico-Guadalajara/Silicon-Design---Flows-and-Methodology-Intern_JR0286647) |
 | Intel | SOC Design Verification Intern (2026 intern) | US, California, Santa Clara | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
 | Intel | Software Engineer Intern | Hillsboro, OR | Dec 13 | [Apply](https://go.vansh.nyc/211?s=y) |
@@ -309,6 +382,9 @@ _Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered 
 | Lyft | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | Lyft | Software Engineer Intern, Test Automation | Montreal, Canada | Oct 19 | [Apply](https://go.vansh.nyc/RT?s=y) |
 | Lyft | UX Research Intern (Summer 2027) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
+| Mastercard | Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece | Athens, Greece | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1) |
+| Mastercard | Associate Consultant Intern, Summer 2027 – Budapest, Hungary | Budapest, Hungary | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Budapest-Hungary/Associate-Consultant-Intern--Summer-2027---Budapest--Hungary_R-287696-1) |
+| Mastercard | Associate Consultant Intern, Summer 2027 – Saudi Arabia | Riyadh, Saudi Arabia | - | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Consultant-Intern--Summer-2027---Saudi-Arabia_R-287594-2) |
 | Mastercard | Software Engineer Intern | Vancouver, Canada | Dec 13 | [Apply](https://go.vansh.nyc/20d?s=y) |
 | Meta | Research Intern — Neural Network Training and Hardware-Software Co-Design | Burlingame, CA | - | [Apply](https://www.metacareers.com/jobs/1560905132724186) |
 | Meta | Software Engineer Intern - Machine Learning - PhD | Sunnyvale, CA +4 | - | [Apply](https://www.metacareers.com/jobs/2180490782513668) |
@@ -398,6 +474,7 @@ _Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered 
 | NVIDIA | Math Libraries Intern, cuEST | Santa Clara, CA | Nov 02 | [Apply](https://go.vansh.nyc/1bE?s=y) |
 | NVIDIA | PhD Research Intern - Agentic Cybersecurity | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933?utm_source=Simplify&ref=Simplify) |
+| NVIDIA | PhD Research Intern, Agentic Cybersecurity - Summer 2027 | US, CA, Santa Clara | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=zapply) |
 | NVIDIA | Product Management MBA Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639?utm_source=Simplify&ref=Simplify) |
@@ -643,11 +720,9 @@ _Target season: Summer 2027. Last checked 2026-12-24. Postings are not filtered 
 | TikTok | Machine Learning Engineer Intern, Visual Search | San Jose, CA | Nov 01 | [Apply](https://go.vansh.nyc/18j?s=y) |
 | TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7716921021072296245?utm_source=Simplify&ref=Simplify) |
 | TikTok | Machine Learning MLOps Intern, Global SRE | San Jose, CA | Nov 01 | [Apply](https://go.vansh.nyc/17S?s=y) |
-| TikTok | Machine Learning Scientist Intern - Local Services | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7703925583541979445?utm_source=Simplify&ref=Simplify) |
 | TikTok | ML Infra Engineer Intern, Ads Infra | San Jose, CA | Nov 01 | [Apply](https://go.vansh.nyc/17V?s=y) |
 | TikTok | POI Content Product Manager Intern | San Jose, CA | Nov 06 | [Apply](https://go.vansh.nyc/1k2?s=y) |
 | TikTok | POI Content Product Manager Intern | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7696000179569854725?utm_source=Simplify&ref=Simplify) |
-| TikTok | Product Operations Intern | LA | - | [Apply](https://lifeattiktok.com/search/7704784971953916213?utm_source=Simplify&ref=Simplify) |
 | TikTok | Product Operations Project Intern - Search Model Data | SF | - | [Apply](https://lifeattiktok.com/search/7715247750312544517?utm_source=Simplify&ref=Simplify) |
 | TikTok | Product Operations Project Intern - Search Model Data | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7715241627905100037?utm_source=Simplify&ref=Simplify) |
 | TikTok | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA | Nov 01 | [Apply](https://go.vansh.nyc/18h?s=y) |
@@ -701,8 +776,6 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 > Source unavailable this run - Adobe (workday): unavailable (HTTPStatusError: Client error '429 Too Many Requests' for url 'https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
 > Source unavailable this run - eBay (workday): unavailable (HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
-> Source unavailable this run - Mastercard (workday): unavailable (HTTPStatusError: Client error '429 Too Many Requests' for url 'https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
 
 <!-- RADAR:END -->
