@@ -10,7 +10,7 @@ So the alert gate is NOVELTY, not content. Listings are never filtered by
 role or season to decide whether to alert: filters guess, and a wrong guess
 means a missed opening, which is the one failure mode with no recovery. A
 posting alerts exactly once, the first time it is seen, and is then
-remembered forever.
+remembered for as long as a source still lists it (see RETENTION_DAYS).
 
 State is plain JSON committed to the repo rather than a binary database, for
 three reasons: a non-technical user can read it, the git diff of a run is
@@ -21,12 +21,17 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from .model import Listing
+from .model import Listing, canonical_url
 
 STATE_VERSION = 1
+
+#: Postings no source has listed for this long are forgotten, so the state
+#: levels off instead of growing forever. Generous on purpose: a source that
+#: is down for a while must not make its postings look new when it returns.
+RETENTION_DAYS = 90
 
 
 @dataclass
@@ -68,7 +73,11 @@ class State:
             print(f"    state file at {path} is unreadable — "
                   "treating this as a first run")
             return cls(path)
-        return cls(path, seen=raw.get("seen") or {},
+        # Re-derive each key from the stored URL, so that a change to
+        # canonical_url does not make known postings look new.
+        seen = {canonical_url(v.get("url") or k): v
+                for k, v in (raw.get("seen") or {}).items()}
+        return cls(path, seen=seen,
                    last_run=raw.get("last_run"))
 
     def save(self, when: date | None = None) -> None:
@@ -113,6 +122,20 @@ class State:
             entry["first_seen"] = (existing or {}).get("first_seen", today)
             entry["last_seen"] = today
             self.seen[listing.key] = entry
+
+    def prune(self, when: date | None = None) -> int:
+        """Forget postings not listed for RETENTION_DAYS. Returns how many.
+
+        Call after record(), which refreshes `last_seen` for everything
+        still listed.
+        """
+        cutoff = ((when or date.today())
+                  - timedelta(days=RETENTION_DAYS)).isoformat()
+        stale = [k for k, v in self.seen.items()
+                 if v.get("last_seen", cutoff) < cutoff]
+        for k in stale:
+            del self.seen[k]
+        return len(stale)
 
     def seen_listings(self) -> list[Listing]:
         return [Listing.from_json(v) for v in self.seen.values()]

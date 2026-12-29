@@ -36,6 +36,8 @@ def _parse_args(argv=None):
     p.add_argument("--config", metavar="PATH", help="path to config.yml")
     p.add_argument("--dry-run", action="store_true",
                    help="report findings without writing state or README")
+    p.add_argument("--state", metavar="PATH",
+                   help="state file to use instead of the configured one")
     p.add_argument("--baseline", action="store_true",
                    help="record every current posting without alerting; "
                         "use once when adopting an already-open season")
@@ -84,7 +86,7 @@ def run(argv=None) -> int:
     print(f"\n{len(found)} unique posting(s) found in {elapsed:.1f}s; "
           f"{len(tracked)} at companies you are watching.")
 
-    state = State.load(cfg.state_path)
+    state = State.load(args.state or cfg.state_path)
 
     # A first run against an in-progress season would otherwise announce
     # every long-open posting as "new". Establish the baseline instead.
@@ -128,6 +130,7 @@ def run(argv=None) -> int:
         return EXIT_NEWS if diff.new else EXIT_OK
 
     state.record(tracked, today)
+    state.prune(today)
     state.save(today)
     print(f"\nState updated ({len(state.seen)} posting(s) remembered).")
 

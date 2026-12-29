@@ -10,3 +10,7 @@ digest-title.txt
 
 # Personal working notes, not part of the project.
 notes_to_self.md
+
+# Lambda packaging output.
+build/
+lambda.zip

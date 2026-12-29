@@ -22,7 +22,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 # Tracking params bolted onto apply links. They are not part of a posting's
 # identity, so they are stripped before the URL is used as a key.
 _TRACKING_PARAM_RE = re.compile(
-    r"^(utm_\w+|gh_src|gh_jid|source|src|ref|referrer|campaign|mc_\w+)$", re.I)
+    r"^(utm_\w+|gh_src|source|src|ref|referrer|campaign|mc_\w+)$", re.I)
 
 
 def canonical_url(url: str) -> str:
@@ -34,8 +34,12 @@ def canonical_url(url: str) -> str:
         return raw.lower()
     if not parts.scheme:
         return raw.lower()
+    # gh_jid is Greenhouse's job ID. It is redundant when the path already
+    # names the job, but on many company sites it is the ONLY thing that
+    # does, so dropping it there would merge different jobs into one.
     query = urlencode([(k, v) for k, v in parse_qsl(parts.query)
-                       if not _TRACKING_PARAM_RE.match(k)])
+                       if not _TRACKING_PARAM_RE.match(k)
+                       and not (k.lower() == "gh_jid" and v in parts.path)])
     return urlunsplit((parts.scheme.lower(), parts.netloc.lower(),
                        parts.path.rstrip("/") or "/", query, ""))
 
