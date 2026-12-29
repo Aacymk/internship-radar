@@ -15,22 +15,21 @@ and is remembered from then on.
 
 <!-- RADAR:START -->
 
-### Tracking 644 open internship posting(s)
+### Tracking 637 open internship posting(s)
 
-_Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered by season or role — you see everything at the companies you follow._
+_Target season: Summer 2027. Last checked 2026-12-29. Postings are not filtered by season or role — you see everything at the companies you follow._
 
-**5 new since the last check:**
+**4 new since the last check:**
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
-| Amazon | Economics Apprentice - Amazon Economics | Seattle, WA | - | [Apply](https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics?utm_source=Simplify&ref=Simplify) |
-| Dropbox | Global Marketing Campaigns Intern (Summer 2027) | Remote - US: All locations | Dec 28 | [Apply](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
-| IBM | Hardware Developer Intern | Tucson, AZ | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928&utm_source=Simplify&ref=Simplify) |
-| Intel | AI Software Engineer Intern | Phoenix, AZ | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283?utm_source=Simplify&ref=Simplify) |
-| Intel | AI Software Engineering Summer Intern | US, Arizona, Phoenix | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283?utm_source=zapply) |
+| Intel | AI Software Engineering Summer Intern | Phoenix, AZ | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) |
+| NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420?utm_source=Simplify&ref=Simplify) |
+| Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO San Diego, CA | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891?utm_source=Simplify&ref=Simplify) |
+| Qualcomm | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO San Diego, CA | Dec 29 | [Apply](https://go.vansh.nyc/2cC?s=y) |
 
 <details>
-<summary>All 644 tracked postings</summary>
+<summary>All 637 tracked postings</summary>
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
@@ -77,7 +76,6 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | - | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program?utm_source=Simplify&ref=Simplify) |
 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | - | [Apply](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | - | [Apply](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | - | [Apply](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program?utm_source=Simplify&ref=Simplify) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | - | [Apply](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | - | [Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&ref=Simplify) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | - | [Apply](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) |
@@ -132,20 +130,20 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Amazon | Software Engineer Intern - Machine Learning/Automated Reasoning | 9 locations Boston, MA Seattle, WA Austin, TX Irvine, CA Arlington County, Arlington, VA NYC Bellevue, WA Sunnyvale, CA San Diego, CA | - | [Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027?utm_source=Simplify&ref=Simplify) |
 | Amazon | Software Engineer Intern, AWS Database | United States | Oct 22 | [Apply](https://go.vansh.nyc/gJ?s=y) |
 | Amazon | Software Engineering Intern | San Francisco, CA | Dec 03 | [Apply](https://go.vansh.nyc/1Sa?s=y) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622153/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622155/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622151/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622152/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622150/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622149/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622148/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622146/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622155/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622150/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622152/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622151/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10622153/apply) |
-| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621262/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621266/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621267/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621265/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621264/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621263/apply) |
+| Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10621262/apply) |
 | Amazon | Software Engineering Intern | San Francisco, CA | - | [Apply](https://www.amazon.jobs/jobs/10619681/apply) |
 | Amazon | Technical Product Manager Intern | Vancouver, BC, Canada | - | [Apply](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027?utm_source=Simplify&ref=Simplify) |
 | Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | - | [Apply](https://jobs.apple.com/en-us/details/200700397?utm_source=Simplify&ref=Simplify) |
@@ -199,12 +197,10 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Coinbase | Accounting Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Oct 09 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Coinbase | Forward Deployed Engineer Intern, HR Technology | New York, NY | Oct 09 | [Apply](https://go.vansh.nyc/Gv?s=y) |
-| Coinbase | Institutional Operations Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) |
 | Coinbase | Internal Audit Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
 | Coinbase | Machine Learning Engineer Intern | Hybrid - San Francisco, CA | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
 | Coinbase | Payment Risk Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) |
 | Coinbase | Policy Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
-| Coinbase | Sales Intern | Hybrid - New York, NY | Sep 08 | [Apply](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) |
 | Coinbase | Security Engineer Intern | New York, NY | Nov 25 | [Apply](https://go.vansh.nyc/1Ju?s=y) |
 | Coinbase | Security Engineer Intern | Hybrid - New York, NY | Nov 25 | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
 | Coinbase | Strategic Sourcing Intern | Hybrid - New York, NY | Nov 10 | [Apply](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
@@ -213,8 +209,8 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Databricks | Software Engineering Intern | 4 locations Bellevue, WA Mountain View, CA San Francisco, CA Vancouver, BC | Oct 12 | [Apply](https://go.vansh.nyc/aD?s=y) |
 | Datadog | Research Science Intern (PhD) | New York, New York, USA; Pittsburgh, Pennsylvania, USA | Sep 15 | [Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) |
 | Datadog | Research Science Intern (PhD) | New York, New York, USA | Nov 30 | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
-| Datadog | Software Engineering Intern | Madrid, Spain | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | Datadog | Software Engineering Intern | Paris, France | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
+| Datadog | Software Engineering Intern | Madrid, Spain | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | Dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | Dec 10 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) |
 | Dropbox | Global Marketing Campaigns Intern (Summer 2027) | Remote - US: All locations | Dec 28 | [Apply](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
 | Figma | PhD Intern, AI Applied Scientist (2027) | San Francisco, CA • New York, NY | Oct 05 | [Apply](https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004) |
@@ -253,12 +249,9 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | IBM | Power Firmware Developer Intern | Austin, TX Rochester, MN | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788&utm_source=Simplify&ref=Simplify) |
 | IBM | Product Manager Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509&utm_source=Simplify&ref=Simplify) |
 | IBM | Quantum Algorithms and Quantum Machine Learning Intern | Chicago, IL | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433&utm_source=Simplify&ref=Simplify) |
-| IBM | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140&utm_source=Simplify&ref=Simplify) |
-| IBM | Quantum Data Analyst Intern | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431&utm_source=Simplify&ref=Simplify) |
 | IBM | Quantum Data Scientist Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776&utm_source=Simplify&ref=Simplify) |
 | IBM | Quantum Error Correction Theory Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910&utm_source=Simplify&ref=Simplify) |
 | IBM | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901&utm_source=Simplify&ref=Simplify) |
-| IBM | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130&utm_source=Simplify&ref=Simplify) |
 | IBM | Quantum Performance and Demonstrations Intern | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798&utm_source=Simplify&ref=Simplify) |
 | IBM | Research Intern - Superconducting Circuit Design for Quantum Computing | Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129&utm_source=Simplify&ref=Simplify) |
 | IBM | Software Developer Intern | 4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&utm_source=Simplify&ref=Simplify) |
@@ -266,6 +259,7 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) |
 | Intel | AI Data Science / Software Engineering PhD Intern New 2027 | Hillsboro, OR | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
 | Intel | AI Software Engineer Intern | Phoenix, AZ | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283?utm_source=Simplify&ref=Simplify) |
+| Intel | AI Software Engineering Summer Intern | Phoenix, AZ | - | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) |
 | Intel | AI Software Engineering Summer Intern | US, Arizona, Phoenix | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283?utm_source=zapply) |
 | Intel | Data Science and Analytics Graduate Intern New 2027 | US, Oregon, Hillsboro | - | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857?utm_source=zapply) |
 | Intel | Design Verification Engineer Intern | 4 locations Austin, TX Santa Clara, CA Hillsboro, OR Fort Collins, CO | Nov 23 | [Apply](https://go.vansh.nyc/1M3?s=y) |
@@ -389,9 +383,9 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | NVIDIA | Math Libraries Intern, cuEST | Santa Clara, CA | Nov 02 | [Apply](https://go.vansh.nyc/1bE?s=y) |
 | NVIDIA | PhD Research Intern - Agentic Cybersecurity | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933?utm_source=Simplify&ref=Simplify) |
-| NVIDIA | PhD Research Intern, Agentic Cybersecurity - Summer 2027 | US, CA, Santa Clara | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=zapply) |
 | NVIDIA | Product Management MBA Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334?utm_source=Simplify&ref=Simplify) |
+| NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management Space Compute MBA Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Research Intern - AI Agent Evaluation and Generation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956?utm_source=Simplify&ref=Simplify) |
@@ -479,7 +473,6 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Qualcomm | Camera HW ASIC Verification Intern | Vancouver, BC, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446721829462?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | Camera Systems Intern | Vancouver, Canada | Oct 30 | [Apply](https://go.vansh.nyc/11v?s=y) |
 | Qualcomm | Deep Learning Research Intern | Markham, ON, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446721913898?utm_source=Simplify&ref=Simplify) |
-| Qualcomm | Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems | Markham, ON, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446721858024?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | Deep Learning Research Intern, Embodied AI Systems | Markham, Canada | Oct 29 | [Apply](https://go.vansh.nyc/ZM?s=y) |
 | Qualcomm | Deep Learning Research Intern, Interim Engineering Systems | Markham, Canada | Oct 28 | [Apply](https://go.vansh.nyc/Yh?s=y) |
 | Qualcomm | Design Automation & Quality Assurance Engineering Intern | Ottawa, Canada | Oct 18 | [Apply](https://go.vansh.nyc/RC?s=y) |
@@ -499,12 +492,14 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Qualcomm | Firmware Engineering Intern | Toronto, Canada | Nov 09 | [Apply](https://go.vansh.nyc/1pw?s=y) |
 | Qualcomm | Firmware Engineering Intern | Toronto, ON, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | Government Technologies Engineering Intern, Qgov | Boulder, CO San Diego, CA | Sep 17 | [Apply](https://go.vansh.nyc/264?s=y) |
+| Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO San Diego, CA | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | - | [Apply](https://qualcomm.eightfold.ai/careers/job/446722198182?utm_source=Simplify&ref=Simplify) |
 | Qualcomm | GPU Compiler Development Intern, HW | Markham, Canada | Nov 18 | [Apply](https://go.vansh.nyc/1Cy?s=y) |
 | Qualcomm | Hardware Engineering Intern, CPU, GPU, SoC, Digital Design, DV | 5 locations San Diego, CA Austin, TX Boxborough, MA Tempe, AZ Santa Clara, CA | Oct 18 | [Apply](https://go.vansh.nyc/Ru?s=y) |
 | Qualcomm | IT Infrastructure & Cloud Engineering Intern | San Diego, CA | Oct 18 | [Apply](https://go.vansh.nyc/Rv?s=y) |
 | Qualcomm | Low Power AI Software Development Intern | Markham, Canada | Oct 18 | [Apply](https://go.vansh.nyc/Rz?s=y) |
 | Qualcomm | Machine Learning & Artificial Intelligence Engineering Intern | 7 locations San Diego, CA Austin, TX Boxborough, MA United States New York, NY Raleigh, NC Santa Clara, CA | Oct 18 | [Apply](https://go.vansh.nyc/Rr?s=y) |
+| Qualcomm | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO San Diego, CA | Dec 29 | [Apply](https://go.vansh.nyc/2cC?s=y) |
 | Qualcomm | Machine Learning AISW Intern | Markham, ON, Canada | Oct 19 | [Apply](https://go.vansh.nyc/c8?s=y) |
 | Qualcomm | Machine Learning Compiler & Performance Engineering Intern | Markham, Canada | Oct 18 | [Apply](https://go.vansh.nyc/Rw?s=y) |
 | Qualcomm | Machine Learning Engineering Intern | Markham, Canada | Nov 04 | [Apply](https://go.vansh.nyc/1ho?s=y) |
@@ -559,23 +554,20 @@ _Target season: Summer 2027. Last checked 2026-12-28. Postings are not filtered 
 | Salesforce | AI Labs Intern, Emerging Talent | San Francisco, CA Seattle, WA | Oct 30 | [Apply](https://go.vansh.nyc/10J?s=y) |
 | Salesforce | AI Research Intern | Palo Alto, CA | Oct 20 | [Apply](https://go.vansh.nyc/cG?s=y) |
 | Salesforce | DevOps Engineer Intern, Security & Government | San Francisco, CA Bellevue, WA | Dec 10 | [Apply](https://go.vansh.nyc/1X0?s=y) |
-| Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN Atlanta, GA | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2?utm_source=Simplify&ref=Simplify) |
 | Salesforce | Product & Program Management Intern | SF NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=Simplify&ref=Simplify) |
 | Salesforce | Product & Program Management Intern | SF NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808?utm_source=Simplify&ref=Simplify) |
+| Salesforce | Product Management Intern - Product Management | SF NYC | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1?utm_source=Simplify&ref=Simplify) |
 | Salesforce | Software Engineer Intern, Security/Government | San Francisco, CA Bellevue, WA | Oct 19 | [Apply](https://go.vansh.nyc/bA?s=y) |
-| Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | San Francisco, CA +1 | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | Salesforce | Summer 2027 Intern - Product & Program Management | 2 Locations | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) |
 | Salesforce | Summer 2027 Intern - Slack Research, PhD | California - San Francisco | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1) |
 | Salesforce | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2) |
 | Salesforce | Summer 2027 Intern - Software Engineer - Security/Government | San Francisco, CA +1 | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) |
-| Salesforce | Summer 2027 Intern- Technical Support | India - Bangalore | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) |
 | Snap | Generative Media Research Intern | Los Angeles, CA | Oct 14 | [Apply](https://go.vansh.nyc/9o?s=y) |
 | Snap | Machine Learning Engineer Intern | LA Bellevue, WA Sunnyvale, CA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI?utm_source=Simplify&ref=Simplify) |
 | Snap | Research Intern | Bellevue, WA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI?utm_source=Simplify&ref=Simplify) |
 | Snap | Research Intern | Bellevue, WA | - | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689?utm_source=Simplify&ref=Simplify) |
 | Snap | Software Engineer Intern - Summer 2027 | Los Angeles, CA +3 | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
 | Snap | Software Engineer Intern - Summer 2027 | 4 locations LA NYC Bellevue, WA Sunnyvale, CA | - | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify) |
-| Snowflake | Product Management Intern | Menlo Park, CA | - | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true&utm_source=Simplify&ref=Simplify) |
 | Stripe | High School Internship - Software Engineering - Summer 2027 | Seattle, WA | - | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
 | TikTok | Agentic AI Decision Platform Software Engineer - Intern - TikTok BRIC - 2027 Start - PhD | San Jose, CA | - | [Apply](https://lifeattiktok.com/search/7705012688944810245) |
 | TikTok | AI Infrastructure Engineer Intern, Recommendation & LLM | San Jose, CA | Aug 25 | [Apply](https://go.vansh.nyc/Ox?s=y) |
