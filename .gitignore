@@ -13,4 +13,4 @@ notes_to_self.md
 
 # Lambda packaging output.
 build/
-lambda.zip
+lambda*.zip

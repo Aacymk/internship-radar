@@ -1,0 +1,112 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Internship Radar - a daily Lambda run with its state kept in S3.
+
+Parameters:
+  CodeBucket:
+    Type: String
+    Default: internship-radar-code-001
+    Description: Bucket (created by hand) that holds the code zip.
+  CodeKey:
+    Type: String
+    Default: lambda-v1.zip
+    Description: Name of the zip. Use a new name for every new build.
+  MemorySize:
+    Type: Number
+    Default: 256
+    AllowedValues: [128, 256, 512]
+  ScheduleExpression:
+    Type: String
+    Default: cron(0 13 * * ? *)
+    Description: When to run, in UTC.
+
+Resources:
+  StateBucket:
+    Type: AWS::S3::Bucket
+    # Keep the history when the stack is deleted.
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+
+  LogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      RetentionInDays: 30
+
+  TrackerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: tracker
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              # ListBucket makes a missing file report NoSuchKey rather
+              # than AccessDenied, which the handler depends on.
+              - Effect: Allow
+                Action: s3:ListBucket
+                Resource: !GetAtt StateBucket.Arn
+              - Effect: Allow
+                Action: [s3:GetObject, s3:PutObject]
+                Resource: !Sub "${StateBucket.Arn}/state.json"
+              - Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !GetAtt LogGroup.Arn
+
+  TrackerFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.12
+      Architectures: [x86_64]
+      Handler: lambda_function.lambda_handler
+      Code:
+        S3Bucket: !Ref CodeBucket
+        S3Key: !Ref CodeKey
+      Role: !GetAtt TrackerRole.Arn
+      MemorySize: !Ref MemorySize
+      Timeout: 120
+      LoggingConfig:
+        LogGroup: !Ref LogGroup
+      Environment:
+        Variables:
+          STATE_BUCKET: !Ref StateBucket
+
+  ScheduleRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: scheduler.amazonaws.com }
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+      Policies:
+        - PolicyName: invoke-tracker
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !GetAtt TrackerFunction.Arn
+
+  DailySchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      ScheduleExpression: !Ref ScheduleExpression
+      FlexibleTimeWindow: { Mode: "OFF" }
+      Target:
+        Arn: !GetAtt TrackerFunction.Arn
+        RoleArn: !GetAtt ScheduleRole.Arn
+
+Outputs:
+  FunctionName:
+    Value: !Ref TrackerFunction
+  StateBucketName:
+    Value: !Ref StateBucket

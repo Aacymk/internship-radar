@@ -1,0 +1,25 @@
+{
+  "Rules": {
+    "LimitMemory": {
+      "Assertions": [
+        {
+          "Assert": { "Fn::Contains": [["128", "256"], { "Ref": "MemorySize" }] },
+          "AssertDescription": "Memory must be 128 or 256 MB."
+        }
+      ]
+    },
+    "LimitFrequency": {
+      "Assertions": [
+        {
+          "Assert": {
+            "Fn::Contains": [
+              ["cron(0 13 * * ? *)", "cron(0 13 ? * MON *)"],
+              { "Ref": "ScheduleExpression" }
+            ]
+          },
+          "AssertDescription": "Run daily or weekly (Mondays) at 13:00 UTC."
+        }
+      ]
+    }
+  }
+}
