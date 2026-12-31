@@ -15,23 +15,20 @@ and is remembered from then on.
 
 <!-- RADAR:START -->
 
-### Tracking 633 open internship posting(s)
+### Tracking 629 open internship posting(s)
 
-_Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered by season or role — you see everything at the companies you follow._
+_Target season: Summer 2027. Last checked 2026-12-31. Postings are not filtered by season or role — you see everything at the companies you follow._
 
-**6 new since the last check:**
+**3 new since the last check:**
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
-| Amazon | Software Engineer Intern | San Francisco, CA | Dec 08 | [Apply](https://go.vansh.nyc/2cV?s=y) |
-| NVIDIA | Developer Relations Manager Intern - CSP Team - Summer 2027 | Santa Clara, CA | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048) |
-| Salesforce | Product Management Intern - Enterprise Security | Seattle, WA SF Bellevue, WA | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085?utm_source=Simplify&ref=Simplify) |
-| Salesforce | Product Management Intern - Enterprise Security | Seattle, WA SF Bellevue, WA | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2?utm_source=Simplify&ref=Simplify) |
-| Salesforce | Product Management Intern, Enterprise Security | Seattle, WA San Francisco, CA Bellevue, WA | Dec 28 | [Apply](https://go.vansh.nyc/2cL?s=y) |
-| Salesforce | Summer 2027 Intern - Product Management, Enterprise Security | 3 Locations | - | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
+| Amazon | Cloud Hardware Development Engineer Intern | Seattle, WA Cupertino, CA Denver, CO | - | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027?utm_source=Simplify&ref=Simplify) |
+| Microsoft | Research Intern - Large Language Model Foundations | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603?utm_source=Simplify&ref=Simplify) |
+| Microsoft | Research Intern, Azure Research - Systems | Redmond, WA | Dec 31 | [Apply](https://go.vansh.nyc/2dO?s=y) |
 
 <details>
-<summary>All 633 tracked postings</summary>
+<summary>All 629 tracked postings</summary>
 
 | Company | Role | Location | Posted | |
 | --- | --- | --- | --- | --- |
@@ -66,6 +63,7 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | Amazon | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Montreal, Canada | Nov 27 | [Apply](https://go.vansh.nyc/1M1?s=y) |
 | Amazon | Business Intelligence Engineer Intern | Seattle, WA | Oct 07 | [Apply](https://go.vansh.nyc/PX?s=y) |
 | Amazon | Cloud Hardware Development Engineer Intern | Austin, TX Cupertino, CA | Oct 22 | [Apply](https://go.vansh.nyc/gL?s=y) |
+| Amazon | Cloud Hardware Development Engineer Intern | Seattle, WA Cupertino, CA Denver, CO | - | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027?utm_source=Simplify&ref=Simplify) |
 | Amazon | Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027 | Austin, TX | - | [Apply](https://www.amazon.jobs/jobs/10628679/apply) |
 | Amazon | Economics Apprentice - Amazon Economics | Seattle, WA | - | [Apply](https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics?utm_source=Simplify&ref=Simplify) |
 | Amazon | Front-End Engineer Intern | Seattle, WA Chicago, IL Bellevue, WA | - | [Apply](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us?utm_source=Simplify&ref=Simplify) |
@@ -183,8 +181,6 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | Capital One | Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) |
 | Capital One | Sr. Associate - Students & Grads - Early Internship Program Manager | 2 Locations | - | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Associate---Students---Grads---Early-Internship-Program-Manager_R1008043-1) |
 | Cisco | Data Engineer I Intern | Research Triangle Park, NC | Nov 30 | [Apply](https://go.vansh.nyc/1Mm?s=y) |
-| Cisco | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | - | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867?utm_source=zapply) |
-| Cisco | Site Reliability Engineer I - Intern - United States | North Carolina, USA | - | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) |
 | Cisco | Site Reliability Engineer I Intern | Research Triangle Park, NC | Dec 20 | [Apply](https://go.vansh.nyc/27g?s=y) |
 | Cisco | Software Engineer Embedded Systems I Intern | San Jose, CA Austin, TX Research Triangle Park, NC | Nov 10 | [Apply](https://go.vansh.nyc/1sE?s=y) |
 | Cloudflare | Intern Program Manager (12 month contract) | Hybrid | Dec 18 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
@@ -208,8 +204,8 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | Coinbase | Tax Information Reporting Intern | Hybrid - New York, NY | Sep 21 | [Apply](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) |
 | Databricks | Data Science Intern (2027 Start) | Mountain View, California; San Francisco, California | Aug 17 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
 | Databricks | Software Engineering Intern | 4 locations Bellevue, WA Mountain View, CA San Francisco, CA Vancouver, BC | Oct 12 | [Apply](https://go.vansh.nyc/aD?s=y) |
-| Datadog | Research Science Intern (PhD) | New York, New York, USA; Pittsburgh, Pennsylvania, USA | Sep 15 | [Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) |
 | Datadog | Research Science Intern (PhD) | New York, New York, USA | Nov 30 | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
+| Datadog | Research Science Intern (PhD) | New York, New York, USA; Pittsburgh, Pennsylvania, USA | Sep 15 | [Apply](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) |
 | Datadog | Software Engineering Intern | Madrid, Spain | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | Datadog | Software Engineering Intern | Paris, France | Sep 08 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | Dropbox | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | Dec 10 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) |
@@ -228,15 +224,10 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307&utm_source=Simplify&ref=Simplify) |
 | IBM | AI Software Engineer Intern | 4 locations San Jose, CA Durham, NC NYC Poughkeepsie, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&utm_source=Simplify&ref=Simplify) |
 | IBM | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA Yorktown Heights, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725&utm_source=Simplify&ref=Simplify) |
-| IBM | Application Developer Intern | Buffalo, NY | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797&utm_source=Simplify&ref=Simplify) |
 | IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354&utm_source=Simplify&ref=Simplify) |
-| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815&utm_source=Simplify&ref=Simplify) |
-| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790&utm_source=Simplify&ref=Simplify) |
 | IBM | Application Modernization Developer Intern | Montreal, QC, Canada Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769&utm_source=Simplify&ref=Simplify) |
 | IBM | Customer Experience Developer Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047&utm_source=Simplify&ref=Simplify) |
 | IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818&utm_source=Simplify&ref=Simplify) |
-| IBM | Data Engineer Intern - AI & Analytics | Monroe, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628&utm_source=Simplify&ref=Simplify) |
-| IBM | Data Engineer Intern - Data Services | Baton Rouge, LA | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824&utm_source=Simplify&ref=Simplify) |
 | IBM | Data Services Consultant Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574&utm_source=Simplify&ref=Simplify) |
 | IBM | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361&utm_source=Simplify&ref=Simplify) |
 | IBM | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada | - | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558&utm_source=Simplify&ref=Simplify) |
@@ -270,15 +261,14 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | JP Morgan Chase | Consumer & Community Banking Intern | Palo Alto, CA Columbus, OH NYC | - | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807923?utm_source=Simplify&ref=Simplify) |
 | JP Morgan Chase | Machine Learning Intern - NLP | London, UK | - | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793?utm_source=Simplify&ref=Simplify) |
 | JPMorganChase | AI Research Associate Intern | New York, NY | Oct 14 | [Apply](https://go.vansh.nyc/9d?s=y) |
-| JPMorganChase | Machine Learning Intern, NLP | New York, NY | Oct 20 | [Apply](https://go.vansh.nyc/bI?s=y) |
 | LinkedIn | AI/ML Engineer Intern | Mountain View, CA | - | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=Simplify&ref=Simplify) |
 | LinkedIn | AI/ML Engineer Intern - Generative AI | Mountain View, CA | - | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162623639?utm_source=Simplify&ref=Simplify) |
 | LinkedIn | Artificial Intelligence/Machine Learning Engineer Intern - Search and Recommender Systems | Mountain View, CA | - | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162623368?utm_source=Simplify&ref=Simplify) |
 | LinkedIn | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA | Dec 08 | [Apply](https://go.vansh.nyc/1Vf?s=y) |
 | Lyft | Content Design Intern (Summer 2027) | Toronto, Canada | Sep 24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
 | Lyft | Data Engineer Intern | Toronto, Canada | Sep 11 | [Apply](https://go.vansh.nyc/Ql?s=y) |
-| Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
+| Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - Toronto) | Toronto, Canada | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
 | Lyft | Hardware Field Quality Engineer Intern (Summer 2027) | Longueuil, Canada | Oct 02 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
 | Lyft | Industrialization Engineer Intern (Summer 2027) | Longueuil, Canada | Sep 28 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) |
@@ -316,6 +306,7 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | Microsoft | Research Intern - Efficient AI Software Systems | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557041731) |
 | Microsoft | Research Intern - Firmware Security | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075140) |
 | Microsoft | Research Intern - Frontier Tuning | 7 locations Boston, MA SF Redmond, WA NYC Sunnyvale, CA Mountain View, CA Baltimore, MD | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075074?utm_source=Simplify&ref=Simplify) |
+| Microsoft | Research Intern - Large Language Model Foundations | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603?utm_source=Simplify&ref=Simplify) |
 | Microsoft | Research Intern - Mind Gliders | Cambridge, MA Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557109739?utm_source=Simplify&ref=Simplify) |
 | Microsoft | Research Intern - MSR Software-Hardware Co-design | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557073455) |
 | Microsoft | Research Intern - Multiple Teams | Cambridge, UK | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138809?utm_source=Simplify&ref=Simplify) |
@@ -323,6 +314,7 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | Microsoft | Research Intern - Quantum Applications | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557076525?utm_source=Simplify&ref=Simplify) |
 | Microsoft | Research Intern - Research in Software Engineering - ML Systems - Agents | Redmond, WA | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557054069) |
 | Microsoft | Research Intern, AI/Machine Learning Numerics & Efficiency | Redmond, WA Mountain View, CA | Nov 19 | [Apply](https://go.vansh.nyc/1Dx?s=y) |
+| Microsoft | Research Intern, Azure Research - Systems | Redmond, WA | Dec 31 | [Apply](https://go.vansh.nyc/2dO?s=y) |
 | Microsoft | Research Intern, Computer Vision and Deep Learning | Redmond, WA | Nov 18 | [Apply](https://go.vansh.nyc/1Cv?s=y) |
 | Microsoft | Research Intern, Firmware Security | Redmond, WA | Nov 17 | [Apply](https://go.vansh.nyc/1BR?s=y) |
 | Microsoft | Security Assurance Intern | Redmond, WA | Sep 11 | [Apply](https://go.vansh.nyc/15H?s=y) |
@@ -382,6 +374,7 @@ _Target season: Summer 2027. Last checked 2026-12-30. Postings are not filtered 
 | NVIDIA | Math Libraries Intern, cuEST | Santa Clara, CA | Nov 02 | [Apply](https://go.vansh.nyc/1bE?s=y) |
 | NVIDIA | PhD Research Intern - Agentic Cybersecurity | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933?utm_source=Simplify&ref=Simplify) |
+| NVIDIA | PhD Research Intern, Agentic Cybersecurity - Summer 2027 | US, CA, Santa Clara | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797?utm_source=zapply) |
 | NVIDIA | Product Management MBA Intern | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada Santa Clara, CA United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334?utm_source=Simplify&ref=Simplify) |
 | NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | - | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420?utm_source=Simplify&ref=Simplify) |
